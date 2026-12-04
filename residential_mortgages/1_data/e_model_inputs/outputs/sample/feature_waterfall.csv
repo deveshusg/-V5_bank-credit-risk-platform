@@ -1,0 +1,145 @@
+field,glossary_position,loaded_as,group,stage_removed,added_at_stage_8,reason,final_fields,permitted_use
+Reference Pool ID,1.0,,identifier,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: identifier,,
+Loan Identifier,2.0,"loans.loan_id, loan_months.loan_id",key,"4: Keys and dates kept to join, not features",false,identifier or month used to join tables,,
+Monthly Reporting Period,3.0,loan_months.reporting_period,key,"4: Keys and dates kept to join, not features",false,identifier or month used to join tables,,
+Channel,4.0,loans.channel,origination,final,false,"final: PD application, PD behavioural, LGD, EAD",loans.channel,"PD application, PD behavioural, LGD, EAD"
+Seller Name,5.0,loans.seller_name,origination,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,segmentation only,,
+Servicer Name,6.0,loan_months.servicer_name,monthly,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,segmentation only,,
+Master Servicer,7.0,,administrative,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: administrative,,
+Original Interest Rate,8.0,loans.note_rate,origination,final,false,"final: PD application, PD behavioural, LGD, EAD; unstable across eras (max era PSI 7.15 > 0.25): kept with treatment, checked by era",loans.note_rate,"PD application, PD behavioural, LGD, EAD"
+Current Interest Rate,9.0,loan_months.current_rate,monthly,final,false,"final: PD behavioural, LGD, EAD (last month's value)",loan_months.current_rate,"PD behavioural, LGD, EAD"
+Original UPB,10.0,loans.orig_upb,origination,final,false,"final: PD application, PD behavioural, LGD, EAD; unstable across eras (max era PSI 1.26 > 0.25): kept with treatment, checked by era",loans.orig_upb,"PD application, PD behavioural, LGD, EAD"
+UPB at Issuance,11.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Current Actual UPB,12.0,loan_months.current_upb,monthly,final,false,"final: PD behavioural, LGD, EAD (last month's value)",loan_months.current_upb,"PD behavioural, LGD, EAD"
+Original Loan Term,13.0,loans.loan_term,origination,final,false,"final: PD application, PD behavioural, LGD, EAD",loans.loan_term,"PD application, PD behavioural, LGD, EAD"
+Origination Date,14.0,loans.orig_date,origination,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,segmentation only,,
+First Payment Date,15.0,loans.first_payment_date,origination,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,segmentation only,,
+Loan Age,16.0,loan_months.loan_age,monthly,final,false,"final: PD behavioural, LGD, EAD (last month's value)",loan_months.loan_age,"PD behavioural, LGD, EAD"
+Remaining Months to Legal Maturity,17.0,loan_months.months_to_legal_maturity,monthly,final,false,"final: PD behavioural, LGD, EAD (last month's value)",loan_months.months_to_legal_maturity,"PD behavioural, LGD, EAD"
+Remaining Months To Maturity,18.0,loan_months.months_to_maturity,monthly,final,false,"final: PD behavioural, LGD, EAD (last month's value)",loan_months.months_to_maturity,"PD behavioural, LGD, EAD"
+Maturity Date,19.0,loan_months.maturity_date,monthly,final,false,"final: PD behavioural, LGD, EAD (last month's value)",loan_months.maturity_date,"PD behavioural, LGD, EAD"
+Original Loan to Value Ratio (LTV),20.0,loans.orig_ltv,origination,final,false,"final: PD application, PD behavioural, LGD, EAD",loans.orig_ltv,"PD application, PD behavioural, LGD, EAD"
+Original Combined Loan to Value Ratio (CLTV),21.0,loans.orig_cltv,origination,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,repeats another field,,
+Number of Borrowers,22.0,loans.num_borrowers,origination,final,false,"final: PD application, PD behavioural, LGD, EAD",loans.num_borrowers,"PD application, PD behavioural, LGD, EAD"
+Debt-To-Income (DTI),23.0,loans.dti,origination,final,false,"final: PD application, PD behavioural, LGD, EAD; unstable across eras (max era PSI 0.59 > 0.25): kept with treatment, checked by era",loans.dti,"PD application, PD behavioural, LGD, EAD"
+Borrower Credit Score at Origination,24.0,loans.credit_score,origination,final,false,"final: PD application, PD behavioural, LGD, EAD; unstable across eras (max era PSI 0.54 > 0.25): kept with treatment, checked by era",loans.credit_score,"PD application, PD behavioural, LGD, EAD"
+Co-Borrower Credit Score at Origination,25.0,loans.co_borrower_credit_score,origination,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,repeats another field,,
+First Time Home Buyer Indicator,26.0,loans.first_time_buyer,origination,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,weak (IV < 0.02),,
+Loan Purpose,27.0,loans.loan_purpose,origination,final,false,"final: PD application, PD behavioural, LGD, EAD; unstable across eras (max era PSI 0.27 > 0.25): kept with treatment, checked by era",loans.loan_purpose,"PD application, PD behavioural, LGD, EAD"
+Property Type,28.0,loans.property_type,origination,final,false,"final: PD application, PD behavioural, LGD, EAD",loans.property_type,"PD application, PD behavioural, LGD, EAD"
+Number of Units,29.0,loans.num_units,origination,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,weak (IV < 0.02),,
+Occupancy Status,30.0,loans.occupancy,origination,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,weak (IV < 0.02),,
+Property State,31.0,loans.property_state,origination,final,false,"final: PD application, PD behavioural, LGD, EAD",loans.property_state,"PD application, PD behavioural, LGD, EAD"
+Metropolitan Statistical Area (MSA) or Metropolitan Statistical Division Area (MSDA),32.0,loans.msa,origination,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,segmentation only,,
+Zip Code Short,33.0,loans.zip3,origination,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,segmentation only,,
+Mortgage Insurance Percentage,34.0,loans.mi_pct,origination,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,repeats another field,,
+Amortization Type,35.0,loans.amortization_type,origination,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,weak (IV < 0.02),,
+Prepayment Penalty Indicator,36.0,loans.prepay_penalty,origination,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,weak (IV < 0.02),,
+Interest Only Loan Indicator,37.0,loans.interest_only,origination,final,false,"final: PD application, PD behavioural, LGD, EAD",loans.interest_only,"PD application, PD behavioural, LGD, EAD"
+Interest Only First Principal And Interest Payment Date,38.0,loans.io_first_pi_date,origination,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,mostly blank,,
+Months to Amortization,39.0,loan_months.months_to_amortization,monthly,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,mostly blank,,
+Current Loan Delinquency Status,40.0,loan_months.delinquency_status,monthly,final,false,"final: PD behavioural, LGD, EAD (last month's value)",loan_months.delinquency_status,"PD behavioural, LGD, EAD"
+Loan Payment History,41.0,loan_months.payment_history,monthly,final,false,"final: PD behavioural, LGD, EAD (last month's value)",loan_months.payment_history,"PD behavioural, LGD, EAD"
+Modification Flag,42.0,loan_months.modification_flag,monthly,final,false,"final: PD behavioural, LGD, EAD (last month's value)",loan_months.modification_flag,"PD behavioural, LGD, EAD"
+Mortgage Insurance Cancellation Indicator,43.0,,administrative,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: administrative,,
+Zero Balance Code,44.0,loan_months.zero_balance_code,quarantined,5: Quarantined for leakage (loss fields kept for LGD measurement only),false,outcome or loss field,,
+Zero Balance Effective Date,45.0,loan_months.zero_balance_date,quarantined,5: Quarantined for leakage (loss fields kept for LGD measurement only),false,outcome or loss field,,
+UPB at the Time of Removal,46.0,loan_months.upb_at_removal,quarantined,5: Quarantined for leakage (loss fields kept for LGD measurement only),false,outcome or loss field,,
+Repurchase Date,47.0,,administrative,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: administrative,,
+Scheduled Principal Current,48.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Total Principal Current,49.0,loan_months.total_principal,monthly,final,false,"final: PD behavioural, LGD, EAD (last month's value)",loan_months.total_principal,"PD behavioural, LGD, EAD"
+Unscheduled Principal Current,50.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Last Paid Installment Date,51.0,loan_months.last_paid_date,quarantined,5: Quarantined for leakage (loss fields kept for LGD measurement only),false,outcome or loss field,,
+Foreclosure Date,52.0,loan_months.foreclosure_date,quarantined,5: Quarantined for leakage (loss fields kept for LGD measurement only),false,outcome or loss field,,
+Disposition Date,53.0,loan_months.disposition_date,quarantined,5: Quarantined for leakage (loss fields kept for LGD measurement only),false,outcome or loss field,,
+Foreclosure Costs,54.0,loan_months.foreclosure_costs,quarantined,5: Quarantined for leakage (loss fields kept for LGD measurement only),false,"outcome or loss field: kept to measure LGD, never an input",,
+Property Preservation and Repair Costs,55.0,loan_months.preservation_repair_costs,quarantined,5: Quarantined for leakage (loss fields kept for LGD measurement only),false,"outcome or loss field: kept to measure LGD, never an input",,
+Asset Recovery Costs,56.0,loan_months.asset_recovery_costs,quarantined,5: Quarantined for leakage (loss fields kept for LGD measurement only),false,"outcome or loss field: kept to measure LGD, never an input",,
+Miscellaneous Holding Expenses and Credits,57.0,loan_months.misc_holding_expenses,quarantined,5: Quarantined for leakage (loss fields kept for LGD measurement only),false,"outcome or loss field: kept to measure LGD, never an input",,
+Associated Taxes for Holding Property,58.0,loan_months.holding_taxes,quarantined,5: Quarantined for leakage (loss fields kept for LGD measurement only),false,"outcome or loss field: kept to measure LGD, never an input",,
+Net Sales Proceeds,59.0,loan_months.net_sales_proceeds,quarantined,5: Quarantined for leakage (loss fields kept for LGD measurement only),false,"outcome or loss field: kept to measure LGD, never an input",,
+Credit Enhancement Proceeds,60.0,loan_months.credit_enhancement_proceeds,quarantined,5: Quarantined for leakage (loss fields kept for LGD measurement only),false,"outcome or loss field: kept to measure LGD, never an input",,
+Repurchase Make Whole Proceeds,61.0,loan_months.repurchase_make_whole_proceeds,quarantined,5: Quarantined for leakage (loss fields kept for LGD measurement only),false,"outcome or loss field: kept to measure LGD, never an input",,
+Other Foreclosure Proceeds,62.0,loan_months.other_foreclosure_proceeds,quarantined,5: Quarantined for leakage (loss fields kept for LGD measurement only),false,"outcome or loss field: kept to measure LGD, never an input",,
+Modification-Related Non-Interest Bearing UPB,63.0,loan_months.mod_non_interest_upb,monthly,final,false,"final: PD behavioural, LGD, EAD (last month's value)",loan_months.mod_non_interest_upb,"PD behavioural, LGD, EAD"
+Principal Forgiveness Amount,64.0,loan_months.principal_forgiveness,quarantined,5: Quarantined for leakage (loss fields kept for LGD measurement only),false,outcome or loss field,,
+Original List Start Date,65.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Original List Price,66.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Current List Start Date,67.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Current List Price,68.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Borrower Credit Score At Issuance,69.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Co-Borrower Credit Score At Issuance,70.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Borrower Credit Score Current,71.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Co-Borrower Credit Score Current,72.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Mortgage Insurance Type,73.0,loans.mi_type,origination,final,false,"final: PD application, PD behavioural, LGD, EAD",loans.mi_type,"PD application, PD behavioural, LGD, EAD"
+Servicing Activity Indicator,74.0,loan_months.servicer_activity,quarantined,5: Quarantined for leakage (loss fields kept for LGD measurement only),false,outcome or loss field,,
+Current Period Modification Loss Amount,75.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Cumulative Modification Loss Amount,76.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Current Period Credit Event Net Gain or Loss,77.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Cumulative Credit Event Net Gain or Loss,78.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Special Eligibility Program,79.0,loans.special_eligibility_program,origination,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,weak (IV < 0.02),,
+Foreclosure Principal Write-off Amount,80.0,loan_months.foreclosure_writeoff,quarantined,5: Quarantined for leakage (loss fields kept for LGD measurement only),false,outcome or loss field,,
+Relocation Mortgage Indicator,81.0,loans.relocation_mortgage,origination,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,weak (IV < 0.02),,
+Zero Balance Code Change Date,82.0,,administrative,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: administrative,,
+Loan Holdback Indicator,83.0,,administrative,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: administrative,,
+Loan Holdback Effective Date,84.0,,administrative,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: administrative,,
+Delinquent Accrued Interest,85.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Property Valuation Method,86.0,loans.property_valuation_method,origination,final,false,"final: PD application, PD behavioural, LGD, EAD",loans.property_valuation_method,"PD application, PD behavioural, LGD, EAD"
+High Balance Loan Indicator,87.0,loans.high_balance_loan,origination,final,false,"final: PD application, PD behavioural, LGD, EAD",loans.high_balance_loan,"PD application, PD behavioural, LGD, EAD"
+ARM Initial Fixed-Rate Period <= 5 YR Indicator,88.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+ARM Product Type,89.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Initial Fixed-Rate Period,90.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Interest Rate Adjustment Frequency,91.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Next Interest Rate Adjustment Date,92.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Next Payment Change Date,93.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Index,94.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+ARM Cap Structure,95.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Initial Interest Rate Cap Up Percent,96.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Periodic Interest Rate Cap Up Percent,97.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Lifetime Interest Rate Cap Up Percent,98.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Mortgage Margin,99.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+ARM Balloon Indicator,100.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+ARM Plan Number,101.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Borrower Assistance Plan,102.0,loan_months.borrower_assistance_plan,monthly,final,false,"final: PD behavioural, LGD, EAD (last month's value)",loan_months.borrower_assistance_plan,"PD behavioural, LGD, EAD"
+High Loan to Value (HLTV) Refinance Option Indicator,103.0,loans.hltv_refi_option,origination,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,weak (IV < 0.02),,
+Deal Name,104.0,,identifier,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: identifier,,
+Repurchase Make Whole Proceeds Flag,105.0,loan_months.repurchase_make_whole_flag,quarantined,5: Quarantined for leakage (loss fields kept for LGD measurement only),false,outcome or loss field,,
+Alternative Delinquency Resolution,106.0,loan_months.alt_delinquency_resolution,monthly,final,false,"final: PD behavioural, LGD, EAD (last month's value)",loan_months.alt_delinquency_resolution,"PD behavioural, LGD, EAD"
+Alternative Delinquency Resolution Count,107.0,loan_months.alt_delinquency_resolution_count,monthly,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,mostly blank,,
+Total Deferral Amount,108.0,loan_months.total_deferral_amount,monthly,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,mostly blank,,
+Payment Deferral Modification Event Indicator,109.0,loan_months.payment_deferral_mod_event,monthly,final,false,"final: PD behavioural, LGD, EAD (last month's value)",loan_months.payment_deferral_mod_event,"PD behavioural, LGD, EAD"
+Interest Bearing UPB,110.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Origination Classic FICO®,111.0,loans.orig_classic_fico,origination,"7: Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",false,repeats another field,,
+Issuance Classic FICO®,112.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Current Classic FICO®,113.0,,empty,"3: Not loaded (identifier, administrative, empty, duplicate)",false,not loaded: empty,,
+Origination VantageScore® 4.0,114.0,,not in files,"2: Not in the files (positions 114-118, added in 2026)",false,added to the glossary in 2026,,
+Issuance VantageScore® 4.0,115.0,,not in files,"2: Not in the files (positions 114-118, added in 2026)",false,added to the glossary in 2026,,
+Current VantageScore® 4.0,116.0,,not in files,"2: Not in the files (positions 114-118, added in 2026)",false,added to the glossary in 2026,,
+Pricing Indicator,117.0,,not in files,"2: Not in the files (positions 114-118, added in 2026)",false,added to the glossary in 2026,,
+Origination Fannie Score™,118.0,,not in files,"2: Not in the files (positions 114-118, added in 2026)",false,added to the glossary in 2026,,
+federal_funds_known_pct,,economy_monthly.federal_funds_known_pct,economy,final,true,"added: known-at economy data (step 1.03); PD behavioural, LGD, EAD",economy_monthly.federal_funds_known_pct,"PD behavioural, LGD, EAD"
+national_hpi_known_sa,,economy_monthly.national_hpi_known_sa,economy,final,true,"added: known-at economy data (step 1.03); PD behavioural, LGD, EAD",economy_monthly.national_hpi_known_sa,"PD behavioural, LGD, EAD"
+new_loan_rate_pct,,economy_monthly.new_loan_rate_pct,economy,final,true,"added: known-at economy data (step 1.03); PD behavioural, LGD, EAD",economy_monthly.new_loan_rate_pct,"PD behavioural, LGD, EAD"
+new_loans_count,,economy_monthly.new_loans_count,economy,final,true,"added: known-at economy data (step 1.03); PD behavioural, LGD, EAD",economy_monthly.new_loans_count,"PD behavioural, LGD, EAD"
+unemployment_known_pct,,economy_monthly.unemployment_known_pct,economy,final,true,"added: known-at economy data (step 1.03); PD behavioural, LGD, EAD",economy_monthly.unemployment_known_pct,"PD behavioural, LGD, EAD"
+delinquency_months,,loan_months.delinquency_months,monthly,final,true,"added: built at load; PD behavioural, LGD, EAD",loan_months.delinquency_months,"PD behavioural, LGD, EAD"
+is_dpd_unknown,,loan_months.is_dpd_unknown,monthly,final,true,"added: built at load; PD behavioural, LGD, EAD",loan_months.is_dpd_unknown,"PD behavioural, LGD, EAD"
+house_price_index_known_sa,,state_house_prices_monthly.house_price_index_known_sa,economy,final,true,"added: known-at economy data (step 1.03); PD behavioural, LGD, EAD",state_house_prices_monthly.house_price_index_known_sa,"PD behavioural, LGD, EAD"
+current_ltv_indexed,,,derived,final,true,added: derived in step 1.19,derived.current_ltv_indexed,"PD behavioural, LGD, EAD"
+current_ltv_downward,,,derived,final,true,added: derived in step 1.19,derived.current_ltv_downward,"PD behavioural, LGD, EAD"
+current_ltv_known,,,derived,final,true,added: derived in step 1.19,derived.current_ltv_known,"PD behavioural, LGD, EAD"
+months_behind_last_month,,,derived,final,true,added: derived in step 1.22,derived.months_behind_last_month,"PD behavioural, LGD, EAD"
+worst_arrears_6m,,,derived,final,true,added: derived in step 1.22,derived.worst_arrears_6m,"PD behavioural, LGD, EAD"
+worst_arrears_12m,,,derived,final,true,added: derived in step 1.22,derived.worst_arrears_12m,"PD behavioural, LGD, EAD"
+months_since_last_arrears,,,derived,final,true,added: derived in step 1.22,derived.months_since_last_arrears,"PD behavioural, LGD, EAD"
+ever_modified,,,derived,final,true,added: derived in step 1.22,derived.ever_modified,"PD behavioural, LGD, EAD"
+ever_forbearance_12m,,,derived,final,true,added: derived in step 1.22,derived.ever_forbearance_12m,"PD behavioural, LGD, EAD"
+payment_deferral_12m,,,derived,final,true,added: derived in step 1.22,derived.payment_deferral_12m,"PD behavioural, LGD, EAD"
+balance_paid_down_share,,,derived,final,true,added: derived in step 1.22,derived.balance_paid_down_share,"PD behavioural, LGD, EAD"
+months_on_book,,,derived,final,true,added: derived in step 1.22,derived.months_on_book,"PD behavioural, LGD, EAD"
+rate_incentive,,,derived,final,true,added: derived in step 1.22,derived.rate_incentive,"PD behavioural, LGD, EAD"
+unemployment_change_12m,,,derived,final,true,added: derived in step 1.22,derived.unemployment_change_12m,"PD behavioural, LGD, EAD"
+state_hpi_change_12m,,,derived,final,true,added: derived in step 1.22,derived.state_hpi_change_12m,"PD behavioural, LGD, EAD"
+orig_unemployment_pct,,,derived,final,true,added: derived in step 1.22,derived.orig_unemployment_pct,"PD behavioural, LGD, EAD"
+orig_fed_funds_pct,,,derived,final,true,added: derived in step 1.22,derived.orig_fed_funds_pct,"PD behavioural, LGD, EAD"
+orig_national_hpi_change_12m,,,derived,final,true,added: derived in step 1.22,derived.orig_national_hpi_change_12m,"PD behavioural, LGD, EAD"

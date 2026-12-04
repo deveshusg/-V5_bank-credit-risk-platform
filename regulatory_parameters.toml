@@ -1,0 +1,43 @@
+[default_days_past_due]
+value = 90
+source = "Basel Framework and IFRS 9"
+paragraph = "CRE36.68 and B5.5.37"
+note = "Basel CRE36.68: more than 90 days past due on a material obligation, or unlikely to pay. IFRS 9 B5.5.37: default presumed no later than 90 days past due (rebuttable). Fannie Mae reports whole months behind; 3 months behind is used as the 90-day point."
+
+[pd_floor]
+value = 0.0005
+source = "Basel Framework"
+paragraph = "CRE32.58"
+
+[mortgage_lgd_floor]
+value = 0.05
+source = "Basel Framework"
+paragraph = "CRE32.59"
+
+[mortgage_asset_correlation]
+value = 0.15
+source = "Basel Framework"
+paragraph = "CRE31.14"
+
+[unlikely_to_pay]
+value = "distressed restructuring"
+source = "Basel Framework"
+paragraph = "CRE36.69"
+note = "Elements taken as indications of unlikeliness to pay include a distressed restructuring that is likely to result in a diminished obligation. Used here: modification flag turning from N to Y. Wording to be verified against the source at the Module 1 audit."
+verified = false
+
+[cure]
+arrears_clean_months = 3
+restructured_clean_months = 12
+source = "Basel Framework"
+paragraph = "CRE36.73"
+note = "Basel sets no probation length; 3 clean months after an arrears default and 12 after a restructuring are a project choice. Paragraph to be verified at the Module 1 audit."
+verified = false
+
+[covid_moratoria]
+relief_start = "2020-03"
+relief_end = "2022-12"
+source = "BCBS, Measures to reflect the impact of Covid-19 (April 2020)"
+paragraph = "days past due counting may be suspended during payment moratoria"
+note = "Adjusted default version: months in a forbearance plan inside the relief window do not count toward the arrears trigger. Window end is a project choice. To be verified at the Module 1 audit."
+verified = false

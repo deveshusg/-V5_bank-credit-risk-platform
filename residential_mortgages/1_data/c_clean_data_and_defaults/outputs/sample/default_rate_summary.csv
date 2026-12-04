@@ -1,0 +1,9 @@
+measure,value,note
+long_run_average,0.009039426043775878,simple average of 25 December snapshots with a full 12-month outcome
+long_run_average_without_2007_2010,0.0064622374492361604,"same, leaving out snapshots from 2007 to 2010"
+downturn_year_2007,0.015012815818381545,national house prices fell -10.4% over the outcome year
+downturn_year_2008,0.033816425120772944,one of the 3 highest default rates (3.38%)
+downturn_year_2009,0.02314659510231466,one of the 3 highest default rates (2.31%)
+downturn_year_2010,0.018302828618968387,one of the 3 highest default rates (1.83%)
+implied_asset_correlation,0.0541340177126641,"method of moments on probit yearly rates, 25 of 25 years (years with no default left out); capital uses 0.15 (CRE31.14). Descriptive check only: includes sampling noise and book-mix change"
+implied_asset_correlation_net_of_sampling_noise,0.04456792324624911,"same, after taking off the binomial sampling variance of each yearly rate; book-mix change still included. Descriptive check only"

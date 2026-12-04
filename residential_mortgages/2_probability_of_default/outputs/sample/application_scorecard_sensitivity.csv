@@ -1,0 +1,4 @@
+scenario,excluded_field,kept_fields,train_fit_rows,mature_test_rows,mature_test_defaults,baseline_mature_test_gini,scenario_mature_test_gini,gini_change,gini_drop_pp,exceeds_5pp_warn
+baseline,none,"credit_score, note_rate, co_borrower_credit_score, dti, orig_cltv, loan_purpose, num_borrowers, orig_upb",16827,7079,45,0.6807853915900546,0.6807853915900546,0.0,0.0,false
+without_orig_ltv,orig_ltv,"credit_score, note_rate, co_borrower_credit_score, dti, orig_cltv, loan_purpose, num_borrowers, orig_upb",16827,7079,45,0.6807853915900546,0.6807853915900546,0.0,0.0,false
+without_credit_score,credit_score,"note_rate, co_borrower_credit_score, dti, orig_cltv, loan_purpose, property_valuation_method, orig_upb",16827,7079,45,0.6807853915900546,0.5916943101759706,-0.08909108141408395,8.909108141408396,true

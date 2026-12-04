@@ -1,0 +1,4 @@
+loan_group,loans,loans_with_12_months,default_within_12_months,default_over_life_so_far
+first 1 month behind,2348,2260,0.16460176991150444,0.2683134582623509
+first 2 months behind,932,907,0.5755237045203969,0.6759656652360515
+never behind,14927,14644,0.0,0.0

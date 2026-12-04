@@ -1,0 +1,68 @@
+dimension,value,years_of_history,defaults,meets_5_years,rule
+all,all,25,702,true,Basel CRE36.82: at least 5 years of data for retail PD
+era,boom,21,182,true,Basel CRE36.82: at least 5 years of data for retail PD
+era,crisis,18,146,true,Basel CRE36.82: at least 5 years of data for retail PD
+era,early_2000s,25,161,true,Basel CRE36.82: at least 5 years of data for retail PD
+era,pandemic,5,49,true,Basel CRE36.82: at least 5 years of data for retail PD
+era,rate_rises,3,15,false,Basel CRE36.82: at least 5 years of data for retail PD
+era,recovery,15,149,true,Basel CRE36.82: at least 5 years of data for retail PD
+loan_purpose,cash-out refinance,25,311,true,Basel CRE36.82: at least 5 years of data for retail PD
+loan_purpose,purchase,25,220,true,Basel CRE36.82: at least 5 years of data for retail PD
+loan_purpose,rate-term refinance,25,171,true,Basel CRE36.82: at least 5 years of data for retail PD
+loan_purpose,refinance (unspecified),18,0,true,Basel CRE36.82: at least 5 years of data for retail PD
+occupancy,investor,25,54,true,Basel CRE36.82: at least 5 years of data for retail PD
+occupancy,principal residence,25,638,true,Basel CRE36.82: at least 5 years of data for retail PD
+occupancy,second home,25,10,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,AK,24,0,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,AL,25,8,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,AR,25,7,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,AZ,25,21,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,CA,25,79,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,CO,25,10,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,CT,25,15,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,DC,23,0,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,DE,25,6,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,FL,25,68,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,GA,25,26,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,HI,24,3,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,IA,25,3,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,ID,25,3,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,IL,25,34,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,IN,25,13,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,KS,25,0,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,KY,25,2,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,LA,25,8,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,MA,25,22,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,MD,25,12,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,ME,24,5,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,MI,25,25,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,MN,25,13,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,MO,25,12,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,MS,25,8,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,MT,25,1,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,NC,25,24,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,ND,25,0,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,NE,25,0,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,NH,25,7,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,NJ,25,21,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,NM,25,5,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,NV,25,9,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,NY,25,24,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,OH,25,34,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,OK,25,9,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,OR,25,12,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,PA,25,22,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,PR,24,6,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,RI,24,2,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,SC,25,10,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,SD,24,0,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,TN,25,13,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,TX,25,43,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,UT,25,2,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,VA,25,7,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,VI,10,1,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,VT,24,0,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,WA,25,21,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,WI,25,20,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,WV,25,5,true,Basel CRE36.82: at least 5 years of data for retail PD
+state,WY,25,1,true,Basel CRE36.82: at least 5 years of data for retail PD

@@ -1,0 +1,5 @@
+field,blank,rows,defaults,default_rate
+credit_score,false,77774,698,0.008974721629336282
+credit_score,true,277,4,0.01444043321299639
+dti,false,76920,687,0.008931357254290171
+dti,true,1131,15,0.013262599469496022

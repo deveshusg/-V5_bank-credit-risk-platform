@@ -1,0 +1,14 @@
+criterion,value,threshold,light,verdict,note
+oot_pit_pd_gini,0.7294428275897133,">= 0.50 green, 0.30-0.50 amber, < 0.30 red",green,approved,Mature out-of-time PIT PD Gini (disjoint=0.6912)
+oot_ttc_pd_gini,0.7340530957236231,">= 0.50 green, 0.30-0.50 amber, < 0.30 red",green,approved,Mature out-of-time TTC PD / behavioural score Gini
+oot_disjoint_pit_pd_gini,0.6911905219860146,">= 0.50 green, 0.30-0.50 amber, < 0.30 red",green,approved,Mature loan-disjoint out-of-time PIT PD Gini (unseen loans only)
+oot_application_score_gini,0.5291766204809683,">= 0.50 green, 0.30-0.50 amber, < 0.30 red",green,approved,Mature out-of-time application score Gini (MOB <= 24)
+max_train_to_oot_gini_drop_pp,21.40983768533744,"< 5pp green, 5-10pp amber, > 10pp red",red,not approved,Largest mature drop in application_score (21.41pp); monitor era drift
+oot_capital_pd_red_grades,0.0,"0 green, 1-2 amber, >= 3 red",green,approved,OOT mature December grades red under capital_pd (pool before margin had 0 red)
+oot_capital_pd_red_cells_pct,0.0,"0% green, <= 5% amber, > 5% red",green,approved,0 of 60 OOT grade x year cells red under capital_pd
+oot_pit_calibration_abs_rel_gap_pct,16.071561956867086,"<= 10% green, 10-20% amber, > 20% red",amber,approved with conditions,Mature OOT PIT shortfall vs observed (mean=0.4413% vs obs=0.5258%)
+all_years_capital_pd_red_grades,1.0,"0 green, 1-2 amber, >= 3 red",amber,approved with conditions,All-mature-years (2000-2024) grades red under capital_pd (1 red; 6 red cells)
+max_psi_oot,0.08156157546593659,"< 0.10 green, 0.10-0.25 amber, > 0.25 red",green,approved,Max PSI across behavioural score and grades (train vs out_of_time)
+max_psi_latest_snapshot,0.555195340222618,"< 0.10 green, 0.10-0.25 amber, > 0.25 red",red,not approved,Max PSI across behavioural score and grades (train vs latest snapshot)
+external_proxy_and_data_governance,12.361062065950328,CRE36.80-82 linkage + restatement/macro vintage evidence,amber,approved with conditions,Fannie Mae proxy book; 12.36% dev rows lack verified reported LTV; origination restatements lack correction dates; macro uses 1m lag proxy
+overall_model_verdict,5.0,0 core red + 0 non-green -> approved; 0 core red -> approved with conditions; >=1 core red -> not approved,amber,approved with conditions,"All core OOT discrimination, capital back-test, and OOT PSI gates pass, with 5 amber/red monitoring conditions (OOT PIT shortfall, Gini drop, latest PSI, CRE36.80-82 proxy linkage)"

@@ -1,0 +1,706 @@
+loan_id,relief,start,status_at_start,redefault_measured_from,worst_behind_6m_before,behind_6m_after,behind_12m_after,defaulted_within_12m,defaulted_within_24m
+579589934791,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+000098514856,forbearance plan,2020-03-01,performing,2020-03-01,0,6,0,false,false
+000098514856,payment deferral,2020-10-01,performing,2020-10-01,6,0,0,false,false
+000131454645,forbearance plan,2025-09-01,performing,2025-09-01,0,,,true,true
+372749176801,forbearance plan,2020-09-01,performing,2020-09-01,0,7,0,false,false
+991938344428,forbearance plan,2020-08-01,performing,2020-08-01,0,0,0,false,false
+674276381549,forbearance plan,2020-04-01,performing,2020-04-01,0,5,0,true,true
+999833820495,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+000097736873,forbearance plan,2024-10-01,performing,2024-10-01,0,,,false,false
+000099052186,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+890969895856,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+692087285324,forbearance plan,2020-07-01,performing,2020-07-01,1,7,12,false,false
+939644484052,modification,2015-06-01,in default,,5,1,1,,
+609625740964,forbearance plan,2020-05-01,performing,2020-05-01,0,3,9,false,true
+000137372399,forbearance plan,2025-02-01,in default,,4,11,,,
+000127508739,forbearance plan,2022-04-01,performing,2022-04-01,0,7,1,true,true
+311522357482,modification,2007-10-01,in default,,4,1,5,,
+412686842456,modification,2009-05-01,in default,2010-05-01,4,0,0,false,false
+275445914210,forbearance plan,2022-01-01,performing,2022-01-01,0,7,0,true,true
+508481026912,forbearance plan,2020-04-01,performing,2020-04-01,0,1,0,false,false
+936714749356,forbearance plan,2020-04-01,performing,2020-04-01,0,0,,false,false
+000098905880,payment deferral,2020-09-01,performing,2020-09-01,4,,,false,false
+000129643648,payment deferral,2023-09-01,in default,2023-11-01,10,0,0,false,false
+000134339840,forbearance plan,2024-10-01,performing,2024-10-01,0,0,0,false,
+921168711194,payment deferral,2021-02-01,performing,2021-02-01,4,,,false,false
+000099278963,forbearance plan,2020-05-01,performing,2020-05-01,0,0,0,false,false
+120400361355,forbearance plan,2020-04-01,performing,2020-04-01,0,0,12,false,true
+132141580443,forbearance plan,2021-04-01,in default,2022-01-01,0,0,0,false,false
+425659493411,forbearance plan,2020-12-01,performing,2020-12-01,1,0,0,false,false
+215571269156,modification,2017-04-01,in default,2018-04-01,13,0,0,false,true
+000133889353,payment deferral,2025-10-01,in default,2025-12-01,3,,,,
+268194155477,modification,2019-06-01,in default,2020-06-01,5,0,0,false,false
+681740387788,forbearance plan,2020-04-01,performing,2020-04-01,0,3,0,false,false
+681740387788,payment deferral,2021-01-01,performing,2021-01-01,5,0,0,false,false
+174077941207,payment deferral,2022-09-01,in default,2022-11-01,4,0,0,false,false
+854191760645,forbearance plan,2020-04-01,performing,2020-04-01,0,0,2,false,false
+420100270435,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+437844757519,forbearance plan,2020-05-01,performing,2020-05-01,0,1,0,false,false
+806879753732,forbearance plan,2020-04-01,performing,2020-04-01,1,7,13,false,true
+827423082396,modification,2010-02-01,in default,2011-05-01,8,0,0,false,false
+650008607154,forbearance plan,2020-04-01,performing,2020-04-01,1,8,14,false,true
+805583734415,modification,2013-05-01,in default,2014-05-01,17,0,0,false,false
+897546339508,forbearance plan,2020-04-01,performing,2020-04-01,0,,,false,false
+258109657153,forbearance plan,2020-05-01,performing,2020-05-01,0,0,0,false,false
+000097759804,forbearance plan,2020-04-01,performing,2020-04-01,0,7,12,false,false
+192417415214,forbearance plan,2020-04-01,performing,2020-04-01,0,3,0,false,false
+731530759797,modification,2010-05-01,in default,2013-07-01,23,0,1,false,false
+000124104593,forbearance plan,2024-02-01,performing,2024-02-01,0,0,0,false,
+000124366667,forbearance plan,2021-06-01,performing,2021-06-01,0,7,0,false,false
+805394133112,modification,2022-08-01,in default,2023-08-01,25,0,0,false,false
+777141674666,payment deferral,2021-11-01,performing,2021-11-01,19,0,0,false,false
+000102155685,forbearance plan,2021-04-01,performing,2021-04-01,0,0,0,false,false
+649593301461,modification,2022-11-01,in default,,25,,,,
+229320419761,modification,2018-01-01,in default,,5,1,,,
+160887032543,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+161088926508,payment deferral,2020-07-01,performing,2020-07-01,2,0,0,false,false
+669622081123,payment deferral,2021-04-01,performing,2021-04-01,5,0,,false,false
+939781094078,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+364632128339,forbearance plan,2020-06-01,performing,2020-06-01,0,6,12,false,false
+152092377370,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+384697817610,modification,2012-02-01,in default,,16,1,,,
+414226390422,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+000123757090,forbearance plan,2024-11-01,performing,2024-11-01,0,0,0,false,
+942142097836,forbearance plan,2020-04-01,performing,2020-04-01,0,0,,false,false
+150474817608,payment deferral,2021-10-01,in default,2021-12-01,18,0,0,false,false
+601358617916,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+750513665401,forbearance plan,2020-04-01,performing,2020-04-01,0,7,,false,false
+000126989141,forbearance plan,2024-03-01,performing,2024-03-01,1,7,0,true,true
+154801658987,modification,2011-04-01,in default,2014-06-01,11,1,1,false,false
+325863334439,payment deferral,2020-12-01,performing,2020-12-01,2,0,,false,false
+729299044546,forbearance plan,2020-06-01,performing,2020-06-01,0,,,false,false
+729299044546,payment deferral,2020-09-01,performing,2020-09-01,2,,,false,false
+244645541695,forbearance plan,2020-04-01,performing,2020-04-01,0,,,false,false
+277061901462,modification,2014-01-01,in default,2015-11-01,17,0,0,true,true
+427471696587,forbearance plan,2022-09-01,performing,2022-09-01,0,4,0,true,true
+427471696587,modification,2023-08-01,in default,,6,3,0,,
+000105351871,payment deferral,2022-02-01,performing,2022-02-01,5,0,0,false,false
+000134053966,forbearance plan,2024-11-01,performing,2024-11-01,0,0,0,false,
+238309172943,forbearance plan,2020-11-01,in default,2024-12-01,8,11,17,false,
+354826507575,forbearance plan,2021-04-01,performing,2021-04-01,0,6,0,false,false
+155549301699,forbearance plan,2020-04-01,performing,2020-04-01,0,0,2,false,false
+727949598277,forbearance plan,2020-05-01,performing,2020-05-01,0,0,0,false,false
+361366115978,modification,2017-11-01,in default,2018-11-01,4,0,0,false,false
+376658873111,forbearance plan,2020-07-01,performing,2020-07-01,0,6,0,false,false
+376658873111,payment deferral,2021-06-01,performing,2021-06-01,10,0,0,false,false
+738808991016,payment deferral,2020-10-01,performing,2020-10-01,2,0,0,false,false
+000134342154,forbearance plan,2022-11-01,performing,2022-11-01,0,0,0,false,false
+489365073586,modification,2014-05-01,in default,,11,6,12,,
+771926423573,forbearance plan,2020-04-01,performing,2020-04-01,0,7,13,false,true
+771926423573,modification,2016-12-01,in default,2017-12-01,6,0,0,false,false
+221717320635,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+382303618840,forbearance plan,2020-04-01,performing,2020-04-01,1,4,10,false,true
+251129806363,forbearance plan,2020-04-01,performing,2020-04-01,0,7,13,false,true
+251129806363,payment deferral,2021-07-01,in default,2021-09-01,15,0,0,false,false
+868649753347,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+765451913635,modification,2009-08-01,in default,2010-08-01,3,0,0,false,true
+621936795418,forbearance plan,2020-07-01,performing,2020-07-01,0,6,0,false,false
+554730027782,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+761434189442,payment deferral,2021-06-01,performing,2021-06-01,12,0,0,false,false
+920197512706,payment deferral,2022-01-01,in default,,20,,,,
+866491753713,modification,2014-03-01,in default,2015-06-01,5,0,0,false,false
+662978467756,forbearance plan,2020-06-01,in default,,7,14,20,,
+621225587354,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+995943597880,modification,2010-09-01,in default,,12,0,2,,
+000099022536,payment deferral,2021-09-01,performing,2021-09-01,12,0,0,false,false
+603360078511,forbearance plan,2020-04-01,performing,2020-04-01,0,,,false,false
+000105608631,forbearance plan,2021-03-01,performing,2021-03-01,0,6,12,true,true
+137665589404,payment deferral,2020-07-01,performing,2020-07-01,3,2,0,true,true
+777798340948,forbearance plan,2020-04-01,performing,2020-04-01,1,0,3,true,true
+909606088121,modification,2017-06-01,in default,2018-11-01,3,0,0,false,false
+320050239636,modification,2010-07-01,in default,2015-01-01,6,4,1,false,false
+129921296844,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+268009789756,forbearance plan,2020-05-01,performing,2020-05-01,1,8,13,true,true
+380175759350,modification,2015-06-01,in default,,17,1,1,,
+489493952013,modification,2007-04-01,in default,,4,1,1,,
+933741502824,forbearance plan,2020-06-01,performing,2020-06-01,0,0,0,false,false
+943025811664,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,true,true
+000127006444,forbearance plan,2022-04-01,performing,2022-04-01,0,2,8,true,true
+000102275238,forbearance plan,2020-11-01,performing,2020-11-01,0,6,12,false,false
+000098158793,forbearance plan,2020-04-01,performing,2020-04-01,0,6,0,false,false
+000098158793,payment deferral,2020-11-01,performing,2020-11-01,6,0,0,false,false
+000099352327,forbearance plan,2020-04-01,performing,2020-04-01,0,5,0,true,true
+000099352327,payment deferral,2021-01-01,in default,2021-03-01,5,0,,false,false
+845414584283,forbearance plan,2020-04-01,performing,2020-04-01,0,7,13,false,false
+636998326349,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+799946549255,modification,2011-03-01,in default,,12,8,14,,
+339200701301,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+343535442748,modification,2017-03-01,in default,2019-11-01,3,4,0,false,false
+177545830855,forbearance plan,2020-11-01,performing,2020-11-01,0,1,0,false,false
+253934706973,forbearance plan,2020-12-01,performing,2020-12-01,0,,,false,false
+571846963851,forbearance plan,2020-04-01,performing,2020-04-01,0,6,11,false,false
+689956412721,modification,2012-08-01,in default,2016-03-01,4,0,1,false,false
+246983298531,forbearance plan,2020-04-01,performing,2020-04-01,0,0,,false,false
+652316962021,modification,2022-05-01,in default,2023-05-01,22,0,0,false,
+371500117298,payment deferral,2020-09-01,in default,2020-12-01,4,0,0,false,false
+828003041108,forbearance plan,2020-04-01,performing,2020-04-01,0,7,,false,false
+427199761735,payment deferral,2021-03-01,performing,2021-03-01,8,0,,,
+439058610924,forbearance plan,2020-06-01,performing,2020-06-01,2,0,0,false,false
+202631102763,payment deferral,2020-08-01,performing,2020-08-01,3,0,0,false,false
+704785147289,modification,2012-08-01,in default,,15,0,,,
+198225101787,modification,2012-07-01,in default,2013-07-01,5,0,0,false,false
+860632092489,modification,2007-04-01,in default,2008-05-01,6,0,0,false,false
+000105230049,payment deferral,2022-02-01,performing,2022-02-01,12,19,0,true,true
+116235158171,payment deferral,2025-01-01,in default,2025-03-01,5,0,,,
+601416220164,modification,2012-12-01,in default,2013-12-01,11,0,0,false,false
+000099183193,payment deferral,2021-09-01,performing,2021-09-01,17,0,0,false,false
+000132683567,forbearance plan,2024-11-01,performing,2024-11-01,0,0,0,true,true
+191886104267,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+230419814597,modification,2010-06-01,in default,,6,4,,,
+673319544953,forbearance plan,2023-04-01,in default,,5,1,7,,
+673319544953,modification,2022-04-01,in default,,36,1,6,,
+469000724153,payment deferral,2021-11-01,in default,2022-01-01,16,0,0,false,false
+442896913294,modification,2025-12-01,in default,,2,,,,
+107694223914,payment deferral,2020-10-01,performing,2020-10-01,3,0,0,true,true
+591471810035,forbearance plan,2020-04-01,performing,2020-04-01,2,8,14,false,false
+875270417917,modification,2023-08-01,in default,,5,0,2,,
+723412162605,payment deferral,2020-07-01,performing,2020-07-01,2,0,0,false,false
+854682889731,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+000099438787,modification,2023-03-01,in default,2024-03-01,29,0,0,false,
+193722308701,modification,2021-03-01,in default,,11,0,,,
+202032455097,modification,2011-09-01,in default,,23,0,4,,
+535799675316,forbearance plan,2020-12-01,performing,2020-12-01,0,7,0,false,false
+104253164287,modification,2002-12-01,in default,2009-06-01,4,1,2,true,true
+000126167353,forbearance plan,2023-02-01,performing,2023-02-01,0,6,12,true,true
+163233805374,modification,2021-04-01,in default,,8,5,11,,
+648409086984,payment deferral,2021-03-01,performing,2021-03-01,7,0,1,false,false
+000130648180,forbearance plan,2023-10-01,performing,2023-10-01,1,7,0,true,true
+742757545122,payment deferral,2020-07-01,performing,2020-07-01,3,,,false,false
+763908949829,modification,2012-08-01,in default,2013-08-01,23,0,0,false,false
+300752914093,modification,2010-04-01,in default,2011-06-01,27,0,0,false,false
+106433082338,forbearance plan,2020-04-01,performing,2020-04-01,1,0,1,true,true
+256506922951,forbearance plan,2020-04-01,performing,2020-04-01,0,0,,false,false
+399158034791,forbearance plan,2020-04-01,in default,2021-11-01,5,3,3,false,false
+000124561402,forbearance plan,2021-06-01,performing,2021-06-01,0,0,0,false,false
+193602952811,forbearance plan,2020-04-01,performing,2020-04-01,0,0,,true,true
+202355011104,modification,2005-09-01,in default,2008-12-01,7,0,0,false,true
+778242807380,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+295757205300,payment deferral,2020-11-01,performing,2020-11-01,4,0,,false,false
+432022009480,modification,2010-12-01,in default,2011-12-01,2,0,0,false,false
+220465227303,forbearance plan,2024-10-01,performing,2024-10-01,0,0,0,true,true
+547133535639,forbearance plan,2021-12-01,performing,2021-12-01,0,7,0,false,false
+728733533984,modification,2009-09-01,in default,2010-09-01,4,0,0,false,false
+000097562900,forbearance plan,2020-03-01,performing,2020-03-01,0,,,false,false
+000098479718,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+000129906925,payment deferral,2025-06-01,performing,2025-06-01,2,5,,true,true
+611601636372,forbearance plan,2020-04-01,performing,2020-04-01,0,,,false,false
+237003017279,modification,2013-08-01,in default,2014-08-01,6,0,0,false,false
+907975752215,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+907975752215,modification,2012-03-01,in default,2013-03-01,4,0,0,false,false
+579589934791,payment deferral,2020-09-01,performing,2020-09-01,5,0,0,false,false
+769091787917,modification,2010-08-01,in default,2011-08-01,2,0,0,false,false
+775684612891,modification,2009-08-01,in default,2010-11-01,12,0,0,false,false
+715267562275,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+560647887601,payment deferral,2020-07-01,performing,2020-07-01,1,0,0,false,false
+589591082998,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+372749176801,payment deferral,2021-07-01,performing,2021-07-01,10,0,0,false,false
+532950260340,forbearance plan,2020-07-01,performing,2020-07-01,1,7,0,true,true
+532950260340,modification,2021-06-01,in default,,9,,,,
+674276381549,modification,2021-04-01,in default,2022-04-01,8,0,0,false,false
+000126270098,forbearance plan,2022-01-01,performing,2022-01-01,1,0,0,false,false
+692087285324,payment deferral,2021-08-01,performing,2021-08-01,12,0,0,false,false
+911814568505,modification,2012-10-01,in default,2014-08-01,35,0,0,false,false
+617829539576,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+000100956795,payment deferral,2021-10-01,performing,2021-10-01,11,0,0,false,false
+578435076937,forbearance plan,2020-05-01,performing,2020-05-01,0,2,2,false,false
+584731535113,forbearance plan,2020-05-01,performing,2020-05-01,0,0,0,false,false
+883934685208,modification,2010-03-01,in default,2015-08-01,5,1,1,false,false
+712205235895,payment deferral,2021-06-01,performing,2021-06-01,11,0,1,false,
+712205235895,modification,2010-11-01,in default,2014-03-01,13,5,4,true,true
+846791783464,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,true
+846862605037,modification,2006-11-01,in default,,4,,,,
+279717884692,forbearance plan,2022-07-01,performing,2022-07-01,1,7,0,true,true
+279717884692,modification,2013-07-01,in default,2018-11-01,21,2,0,false,false
+508481026912,payment deferral,2020-10-01,performing,2020-10-01,5,0,0,false,false
+000098905880,forbearance plan,2020-04-01,performing,2020-04-01,0,0,,false,false
+000099293338,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+000129643648,forbearance plan,2022-10-01,performing,2022-10-01,0,7,0,true,true
+000102471351,forbearance plan,2021-10-01,in default,2022-03-01,5,0,0,true,true
+000102471351,payment deferral,2021-12-01,in default,2022-03-01,7,0,1,true,true
+000099038828,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+000099278963,payment deferral,2020-11-01,performing,2020-11-01,6,0,0,false,false
+120400361355,payment deferral,2020-09-01,performing,2020-09-01,5,11,0,true,true
+132141580443,payment deferral,2021-09-01,in default,2022-01-01,5,0,1,false,false
+132141580443,modification,2017-04-01,in default,2022-01-01,6,2,4,false,false
+699488252671,modification,2004-10-01,in default,2016-09-01,5,0,0,false,false
+235048993095,modification,2018-09-01,in default,2019-09-01,7,0,0,false,true
+288682072397,modification,2011-05-01,in default,2012-05-01,9,0,0,false,false
+423044964882,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+489584476930,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+248395615274,forbearance plan,2020-05-01,performing,2020-05-01,0,0,0,false,false
+471396091721,modification,2015-01-01,in default,2016-01-01,5,0,0,false,false
+854191760645,payment deferral,2020-10-01,performing,2020-10-01,6,2,3,false,false
+419774684147,payment deferral,2021-08-01,in default,2021-10-01,10,,,false,false
+701166606801,modification,2014-12-01,in default,2015-12-01,13,0,0,false,false
+801940831551,modification,2010-09-01,in default,,6,0,2,,
+000101150428,payment deferral,2023-09-01,performing,2023-09-01,2,2,0,false,false
+101952284360,modification,2010-05-01,in default,2011-05-01,11,0,0,false,false
+461224271873,forbearance plan,2020-04-01,performing,2020-04-01,0,7,13,true,true
+461224271873,modification,2022-06-01,in default,2023-06-01,22,0,0,true,true
+000098744113,forbearance plan,2020-03-01,performing,2020-03-01,0,2,0,false,false
+000099694809,forbearance plan,2020-06-01,performing,2020-06-01,0,0,0,false,false
+608765591203,modification,2010-04-01,in default,2011-04-01,15,0,0,false,true
+000099710901,forbearance plan,2021-02-01,performing,2021-02-01,0,1,0,false,false
+757119416719,modification,2010-05-01,in default,2011-05-01,8,0,0,false,false
+223710696836,forbearance plan,2020-04-01,performing,2020-04-01,0,3,,false,false
+390454365372,modification,2011-06-01,in default,2012-06-01,10,0,0,false,false
+000099499614,forbearance plan,2022-09-01,performing,2022-09-01,0,7,,true,true
+680014321971,modification,2018-04-01,in default,2019-04-01,1,0,0,false,false
+669622081123,forbearance plan,2020-04-01,performing,2020-04-01,0,5,0,false,false
+000126827635,forbearance plan,2023-08-01,performing,2023-08-01,0,0,0,false,false
+322215853206,modification,2010-10-01,in default,,16,0,1,,
+393908933458,modification,2022-09-01,in default,2023-09-01,25,0,0,false,false
+989238764382,forbearance plan,2022-05-01,in default,2022-10-01,3,0,3,true,true
+995720176626,modification,2015-01-01,in default,2016-05-01,4,0,0,false,false
+149264155992,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+000126989141,modification,2025-02-01,in default,,9,0,,,
+160389662523,modification,2017-02-01,in default,,7,3,3,,
+325863334439,forbearance plan,2020-09-01,performing,2020-09-01,0,0,,false,false
+472704083629,modification,2014-04-01,in default,,17,1,2,,
+480454540506,forbearance plan,2020-05-01,performing,2020-05-01,0,0,0,false,false
+883108450547,modification,2012-05-01,in default,,31,0,,,
+897112549159,modification,2013-12-01,in default,2014-12-01,4,0,0,false,false
+238309172943,payment deferral,2022-02-01,in default,2024-12-01,19,2,1,false,
+354826507575,payment deferral,2022-04-01,performing,2022-04-01,11,0,0,false,false
+488951724656,modification,2022-11-01,in default,2023-11-01,21,0,0,,
+258193059611,modification,2014-05-01,in default,2015-05-01,16,0,0,false,false
+719544554785,modification,2010-07-01,in default,2011-07-01,13,0,0,false,false
+727949598277,payment deferral,2020-11-01,performing,2020-11-01,2,0,0,false,false
+225509546231,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+229274381107,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+373222256872,modification,2014-01-01,in default,2015-01-01,32,0,0,false,false
+589204384645,modification,2006-03-01,in default,2007-03-01,5,0,0,false,false
+232625590470,forbearance plan,2020-05-01,performing,2020-05-01,0,,,false,false
+382313263710,modification,2018-05-01,in default,,5,0,0,,
+914679903863,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+920197512706,forbearance plan,2020-04-01,performing,2020-04-01,0,7,13,false,true
+000100856115,forbearance plan,2020-12-01,performing,2020-12-01,0,3,0,false,false
+000135068629,forbearance plan,2023-06-01,performing,2023-06-01,0,4,10,true,true
+621225587354,payment deferral,2020-09-01,performing,2020-09-01,5,0,0,false,false
+809568527891,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+000098642230,forbearance plan,2020-05-01,performing,2020-05-01,0,0,,false,false
+000098814495,forbearance plan,2024-02-01,performing,2024-02-01,0,0,0,false,
+000099022536,forbearance plan,2020-08-01,performing,2020-08-01,0,6,12,false,false
+000099112933,forbearance plan,2020-03-01,performing,2020-03-01,0,0,0,false,false
+000098642230,payment deferral,2020-09-01,performing,2020-09-01,3,,,false,false
+000123237321,forbearance plan,2025-10-01,performing,2025-10-01,0,,,,
+103951329682,payment deferral,2021-10-01,performing,2021-10-01,14,,,false,false
+106282740614,forbearance plan,2020-05-01,performing,2020-05-01,0,0,0,false,false
+598539084728,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+346653396925,payment deferral,2022-08-01,in default,2022-08-01,24,5,1,true,true
+972412967213,modification,2010-12-01,in default,2013-02-01,5,0,1,false,true
+777798340948,payment deferral,2020-10-01,performing,2020-10-01,6,3,0,true,true
+928597908974,payment deferral,2021-06-01,performing,2021-06-01,13,0,0,false,false
+123834930091,modification,2014-10-01,in default,,5,0,1,,
+943025811664,payment deferral,2020-10-01,in default,2020-12-01,6,0,0,false,false
+000127088409,payment deferral,2024-07-01,in default,2024-09-01,3,0,0,false,
+000102783556,payment deferral,2024-07-01,performing,2024-07-01,2,1,1,false,
+000128370121,forbearance plan,2024-01-01,performing,2024-01-01,1,1,1,false,
+000099403395,forbearance plan,2020-05-01,performing,2020-05-01,0,0,,false,false
+669696613891,forbearance plan,2020-07-01,performing,2020-07-01,0,0,0,false,false
+831055615289,forbearance plan,2021-05-01,performing,2021-05-01,0,0,0,false,false
+000097678554,modification,2022-03-01,in default,,26,6,12,,
+571846963851,payment deferral,2021-05-01,performing,2021-05-01,11,0,0,false,false
+627944155462,modification,2012-06-01,in default,2013-09-01,2,0,0,false,false
+652316962021,forbearance plan,2020-05-01,performing,2020-05-01,1,8,14,false,true
+000104599761,forbearance plan,2021-03-01,performing,2021-03-01,0,6,12,false,true
+217649438213,forbearance plan,2020-04-01,performing,2020-04-01,0,7,13,false,false
+222444327551,modification,2020-02-01,in default,2021-02-01,5,0,0,false,false
+217649438213,payment deferral,2021-07-01,performing,2021-07-01,14,,,false,false
+371500117298,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,true,true
+202631102763,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+695813472959,modification,2012-08-01,in default,2018-10-01,12,0,1,false,false
+922006811443,forbearance plan,2020-04-01,performing,2020-04-01,0,7,0,false,false
+922006811443,payment deferral,2021-01-01,performing,2021-01-01,9,0,0,false,false
+555400456296,payment deferral,2021-12-01,in default,2022-08-01,18,0,0,false,false
+000105800456,payment deferral,2024-09-01,in default,,3,,,,
+979140201407,forbearance plan,2020-04-01,performing,2020-04-01,0,,,false,false
+000099183193,forbearance plan,2020-03-01,performing,2020-03-01,0,6,12,false,false
+000129003660,forbearance plan,2025-11-01,performing,2025-11-01,1,,,,
+808774322462,modification,2009-08-01,in default,2010-08-01,6,0,0,false,false
+843180010037,modification,2001-12-01,in default,2011-02-01,4,0,2,false,false
+821399303002,modification,2011-06-01,in default,2012-06-01,12,0,0,true,true
+442896913294,forbearance plan,2022-07-01,performing,2022-07-01,0,2,0,false,false
+107694223914,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,true,true
+854682889731,payment deferral,2020-08-01,performing,2020-08-01,3,0,0,false,false
+000099438787,forbearance plan,2020-05-01,performing,2020-05-01,0,3,9,true,true
+000099438787,payment deferral,2020-08-01,performing,2020-08-01,2,6,12,true,true
+195650708142,modification,2021-01-01,in default,2022-01-01,2,0,0,false,false
+522470289250,modification,2017-05-01,in default,,5,0,4,,
+536329575305,payment deferral,2021-06-01,in default,2021-08-01,9,0,0,false,false
+985663867826,modification,2012-07-01,in default,,2,5,11,,
+100576842213,forbearance plan,2020-04-01,in default,,3,8,14,,
+100576842213,payment deferral,2021-07-01,in default,,16,0,,,
+982436920378,modification,2014-08-01,in default,2015-08-01,7,0,0,false,false
+000097589206,forbearance plan,2020-04-01,performing,2020-04-01,0,6,0,false,false
+000097589206,payment deferral,2020-11-01,performing,2020-11-01,6,,,false,false
+163233805374,forbearance plan,2020-04-01,performing,2020-04-01,0,4,0,true,true
+818749986080,payment deferral,2021-11-01,performing,2021-11-01,11,0,0,false,false
+000135866815,forbearance plan,2025-09-01,performing,2025-09-01,0,,,false,false
+324021282011,forbearance plan,2020-04-01,performing,2020-04-01,0,2,0,false,false
+454458331819,forbearance plan,2020-12-01,in default,,0,6,,,
+442404660909,forbearance plan,2020-04-01,performing,2020-04-01,2,7,13,false,true
+442404660909,modification,2022-04-01,in default,,21,0,1,,
+106433082338,payment deferral,2020-10-01,in default,2020-12-01,7,1,,false,false
+403626769013,modification,2011-12-01,in default,2012-12-01,4,0,0,false,false
+322407636470,payment deferral,2022-09-01,performing,2022-09-01,6,0,0,false,false
+322614299177,forbearance plan,2020-04-01,performing,2020-04-01,0,7,0,false,true
+776561539218,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+295757205300,forbearance plan,2020-05-01,performing,2020-05-01,0,0,0,false,false
+305405545018,forbearance plan,2020-04-01,performing,2020-04-01,1,7,11,false,true
+440260358234,forbearance plan,2020-05-01,performing,2020-05-01,0,3,0,false,false
+440260358234,payment deferral,2021-05-01,performing,2021-05-01,6,0,0,false,false
+220465227303,payment deferral,2025-03-01,in default,2025-05-01,3,0,,,
+000099228716,forbearance plan,2020-04-01,performing,2020-04-01,0,7,0,false,false
+187759397201,modification,2006-07-01,in default,,7,2,5,,
+192345165377,modification,2017-10-01,in default,2020-02-01,4,1,6,false,false
+312162127797,modification,2018-05-01,in default,2019-05-01,4,0,0,false,false
+481142896460,forbearance plan,2020-05-01,performing,2020-05-01,0,3,6,false,true
+769091787917,payment deferral,2020-09-01,performing,2020-09-01,5,0,,false,false
+000097480711,forbearance plan,2020-04-01,performing,2020-04-01,0,5,11,false,false
+000097480711,payment deferral,2021-07-01,performing,2021-07-01,13,0,,false,false
+750788734773,modification,2010-10-01,in default,2016-01-01,11,0,1,false,false
+715267562275,payment deferral,2020-07-01,performing,2020-07-01,3,0,0,false,false
+560647887601,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+589591082998,payment deferral,2020-07-01,performing,2020-07-01,2,0,0,false,false
+000134067570,payment deferral,2025-07-01,in default,2025-09-01,3,,,,
+687968557593,forbearance plan,2020-04-01,performing,2020-04-01,0,0,,false,false
+788563565059,forbearance plan,2023-02-01,in default,,0,7,13,,
+000098215379,forbearance plan,2020-05-01,performing,2020-05-01,0,0,,true,true
+000098310887,modification,2025-02-01,in default,,7,0,,,
+000098800012,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,true,true
+000098838175,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+000098215379,payment deferral,2020-09-01,in default,2020-11-01,3,0,,false,false
+000124458029,forbearance plan,2024-11-01,performing,2024-11-01,1,,,false,false
+617829539576,payment deferral,2020-07-01,performing,2020-07-01,3,0,0,false,false
+774105147217,payment deferral,2021-04-01,performing,2021-04-01,10,0,0,false,false
+000100956795,forbearance plan,2020-10-01,performing,2020-10-01,0,6,0,false,false
+622310499290,forbearance plan,2020-04-01,performing,2020-04-01,0,0,,false,false
+000127508739,payment deferral,2023-02-01,in default,2024-12-01,10,1,1,true,true
+702463228103,modification,2016-01-01,in default,,7,0,0,,
+889201860077,forbearance plan,2020-05-01,performing,2020-05-01,0,7,0,false,false
+896378808127,modification,2012-03-01,in default,,12,0,1,,
+889201860077,payment deferral,2021-04-01,performing,2021-04-01,11,1,0,false,false
+707892467165,modification,2012-03-01,in default,2013-03-01,14,0,0,true,true
+895471473538,payment deferral,2021-04-01,performing,2021-04-01,12,0,0,false,false
+279717884692,payment deferral,2023-07-01,in default,2023-09-01,12,0,0,false,false
+955013498316,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+331102780361,modification,2015-03-01,in default,2016-12-01,7,3,0,false,false
+921169773640,forbearance plan,2020-04-01,performing,2020-04-01,0,0,,true,true
+530798493332,modification,2010-03-01,in default,2019-07-01,10,0,23,false,false
+000097840137,forbearance plan,2020-03-01,performing,2020-03-01,0,0,0,false,false
+000098493749,modification,2024-04-01,in default,,8,5,1,,
+000099038828,payment deferral,2020-07-01,performing,2020-07-01,3,0,0,false,false
+284069537922,modification,2010-09-01,in default,,9,0,2,,
+692854160108,modification,2010-09-01,in default,2011-09-01,11,0,0,false,false
+215571269156,payment deferral,2022-09-01,in default,2022-11-01,8,1,0,false,false
+980038338872,modification,2016-01-01,in default,,12,2,1,,
+000124439785,modification,2024-01-01,in default,2025-01-01,9,0,0,,
+153462152086,forbearance plan,2020-04-01,performing,2020-04-01,0,0,,false,false
+156140616523,forbearance plan,2021-06-01,in default,,5,12,0,,
+297029919591,modification,2009-08-01,in default,2010-08-01,4,0,0,false,false
+000097663883,forbearance plan,2020-05-01,performing,2020-05-01,0,0,0,false,false
+000098586403,modification,2022-07-01,in default,2023-07-01,14,0,0,false,false
+000133889353,forbearance plan,2025-07-01,performing,2025-07-01,0,,,true,true
+174288537060,forbearance plan,2020-04-01,performing,2020-04-01,0,1,0,false,false
+174288537060,payment deferral,2020-12-01,performing,2020-12-01,1,0,0,false,false
+363437622948,modification,2014-07-01,in default,,6,0,1,,
+000099239307,forbearance plan,2025-10-01,performing,2025-10-01,0,,,,
+000124686621,forbearance plan,2021-12-01,performing,2021-12-01,0,0,0,false,false
+174077941207,forbearance plan,2021-09-01,performing,2021-09-01,1,1,0,true,true
+535336700507,payment deferral,2021-04-01,performing,2021-04-01,12,0,0,false,false
+701166606801,forbearance plan,2020-05-01,performing,2020-05-01,0,1,6,false,true
+560212166169,modification,2011-07-01,in default,2014-09-01,5,0,3,false,false
+815083917164,forbearance plan,2020-05-01,performing,2020-05-01,0,0,0,false,false
+650008607154,payment deferral,2021-08-01,performing,2021-08-01,17,20,0,true,true
+650008607154,modification,2018-01-01,in default,2019-01-01,5,0,0,false,false
+252344578840,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+258109657153,payment deferral,2020-07-01,performing,2020-07-01,2,0,0,false,false
+427101322617,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+000097759804,payment deferral,2021-10-01,performing,2021-10-01,14,0,0,false,false
+777141674666,forbearance plan,2020-04-01,performing,2020-04-01,0,7,13,false,false
+000099710901,payment deferral,2021-05-01,performing,2021-05-01,2,4,3,false,false
+000099326094,modification,2024-02-01,in default,2025-02-01,3,0,0,,
+000100370787,forbearance plan,2020-10-01,performing,2020-10-01,1,0,5,true,true
+000100370787,payment deferral,2021-04-01,in default,,6,5,10,,
+797910537439,modification,2010-07-01,in default,2011-07-01,3,0,0,false,false
+650988250482,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+649593301461,forbearance plan,2020-04-01,in default,,2,6,12,,
+000098102171,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+000098714092,payment deferral,2021-04-01,performing,2021-04-01,12,0,0,false,false
+807143291592,modification,2008-02-01,in default,,8,2,7,,
+000097519532,payment deferral,2020-12-01,performing,2020-12-01,2,0,,false,false
+421222440113,forbearance plan,2021-01-01,performing,2021-01-01,0,6,12,false,true
+421222440113,modification,2022-07-01,in default,,15,0,,,
+977332434876,modification,2022-07-01,in default,2023-07-01,21,0,0,false,false
+187790950859,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+953427428124,modification,2009-12-01,in default,2013-08-01,6,0,1,false,false
+150474817608,forbearance plan,2020-04-01,performing,2020-04-01,0,7,13,false,true
+000099699039,forbearance plan,2021-04-01,performing,2021-04-01,0,0,0,false,false
+893744090255,modification,2010-08-01,in default,2011-08-01,4,0,0,false,false
+929998440746,forbearance plan,2020-04-01,performing,2020-04-01,1,0,0,false,false
+489183348684,modification,2012-06-01,in default,,24,2,4,,
+000124082579,forbearance plan,2022-01-01,performing,2022-01-01,1,0,0,false,false
+155549301699,payment deferral,2021-10-01,performing,2021-10-01,6,0,0,false,false
+274490559049,forbearance plan,2020-11-01,performing,2020-11-01,0,0,0,false,false
+738808991016,forbearance plan,2020-07-01,performing,2020-07-01,0,0,0,false,false
+291991152633,payment deferral,2020-08-01,performing,2020-08-01,3,0,,false,false
+295125214887,forbearance plan,2020-09-01,performing,2020-09-01,1,0,0,false,false
+776754582192,forbearance plan,2020-05-01,performing,2020-05-01,0,5,0,false,false
+797092403238,forbearance plan,2020-04-01,performing,2020-04-01,0,1,0,false,false
+776754582192,payment deferral,2021-05-01,performing,2021-05-01,10,0,0,false,false
+228066164289,modification,2012-12-01,in default,2013-12-01,6,0,0,false,false
+350476666738,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+382303618840,payment deferral,2021-08-01,in default,,10,0,,,
+397678189946,payment deferral,2020-12-01,in default,2021-03-01,8,0,0,false,false
+843497062723,forbearance plan,2020-06-01,performing,2020-06-01,0,0,0,false,false
+405853221746,forbearance plan,2020-04-01,performing,2020-04-01,0,0,,false,false
+418910633783,forbearance plan,2020-04-01,performing,2020-04-01,0,6,12,false,false
+418910633783,payment deferral,2021-07-01,performing,2021-07-01,14,0,0,false,false
+000132088989,payment deferral,2024-09-01,in default,2024-11-01,7,0,1,false,
+822238943849,forbearance plan,2020-12-01,performing,2020-12-01,0,0,5,true,true
+822238943849,modification,2023-04-01,in default,2024-04-01,11,0,0,false,
+126108185613,modification,2018-04-01,in default,2023-05-01,4,0,2,false,false
+739433121332,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+346653396925,forbearance plan,2020-04-01,in default,2022-08-01,4,11,16,true,true
+980609863047,modification,2020-03-01,in default,2021-03-01,25,0,0,true,true
+000105608631,payment deferral,2022-04-01,in default,2022-06-01,12,0,0,false,false
+130593641210,modification,2014-07-01,in default,2017-01-01,10,0,0,false,false
+793230656975,forbearance plan,2020-05-01,performing,2020-05-01,0,0,0,false,false
+563198596780,forbearance plan,2020-04-01,performing,2020-04-01,0,,,false,false
+565167869919,modification,2010-04-01,in default,,6,1,2,,
+928597908974,forbearance plan,2020-04-01,performing,2020-04-01,0,6,12,false,false
+268334746862,modification,2010-03-01,in default,2012-05-01,5,0,0,false,false
+213058672680,forbearance plan,2022-03-01,performing,2022-03-01,0,0,0,false,false
+000127495651,forbearance plan,2024-10-01,performing,2024-10-01,0,0,0,false,
+000127652883,forbearance plan,2023-01-01,in default,2023-05-01,2,0,0,false,false
+123560031377,forbearance plan,2020-04-01,performing,2020-04-01,0,1,7,false,false
+000099814915,payment deferral,2020-10-01,performing,2020-10-01,5,0,,false,false
+191049009567,modification,2015-04-01,in default,2016-04-01,16,0,0,false,false
+663163798569,modification,2009-12-01,in default,2010-12-01,3,0,0,false,true
+831055615289,payment deferral,2021-11-01,performing,2021-11-01,5,0,0,false,false
+259945539422,modification,2010-09-01,in default,,12,3,9,,
+789578350501,modification,2011-08-01,in default,2012-12-01,15,0,0,true,true
+793378295648,forbearance plan,2020-04-01,performing,2020-04-01,0,0,,false,false
+849297439081,forbearance plan,2025-01-01,performing,2025-01-01,0,0,,,
+000097678554,payment deferral,2025-09-01,in default,,4,,,,
+326769313716,modification,2011-10-01,in default,2012-10-01,5,0,0,false,false
+251900521731,payment deferral,2020-10-01,performing,2020-10-01,5,0,0,false,false
+827003983820,forbearance plan,2020-12-01,performing,2020-12-01,0,0,,true,true
+384740847414,payment deferral,2020-11-01,performing,2020-11-01,4,0,,,
+528832427590,forbearance plan,2020-04-01,performing,2020-04-01,1,0,0,false,false
+435257751794,modification,2010-01-01,in default,2011-01-01,4,0,0,false,false
+444015276009,payment deferral,2020-12-01,in default,2021-02-01,5,0,0,false,false
+427199761735,forbearance plan,2020-04-01,performing,2020-04-01,1,4,0,false,
+372616263437,forbearance plan,2020-04-01,performing,2020-04-01,0,0,,false,false
+111324745784,modification,2010-09-01,in default,2011-09-01,8,0,0,false,false
+141810713446,forbearance plan,2020-10-01,performing,2020-10-01,0,2,2,false,false
+836109789385,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,true,true
+847655227270,modification,2010-06-01,in default,,6,1,7,,
+305539686345,payment deferral,2021-09-01,performing,2021-09-01,17,0,0,false,false
+307082378663,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+538650323979,modification,2009-08-01,in default,2011-08-01,4,3,6,false,false
+548789442435,forbearance plan,2020-05-01,performing,2020-05-01,0,0,0,false,false
+555400456296,forbearance plan,2020-05-01,performing,2020-05-01,0,6,12,false,true
+555400456296,modification,2011-06-01,in default,2012-06-01,9,0,0,false,false
+708349190432,forbearance plan,2020-05-01,performing,2020-05-01,1,8,14,false,true
+829607374286,forbearance plan,2020-04-01,performing,2020-04-01,0,0,,false,false
+265562973252,modification,2010-06-01,in default,2011-06-01,7,0,0,false,false
+882992504529,forbearance plan,2020-04-01,performing,2020-04-01,0,,,false,false
+224465320043,modification,2015-02-01,in default,,14,0,3,,
+386938926454,forbearance plan,2020-06-01,performing,2020-06-01,1,,,false,false
+442826299840,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+934096801112,modification,2010-07-01,in default,2011-07-01,6,0,0,false,false
+908908227421,modification,2012-10-01,in default,2013-10-01,11,0,0,false,false
+535799675316,payment deferral,2021-08-01,performing,2021-08-01,8,0,0,false,false
+880010277473,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+925149443425,payment deferral,2020-09-01,performing,2020-09-01,4,0,0,false,false
+100576842213,modification,2020-01-01,in default,,3,5,11,,
+000097723537,forbearance plan,2020-06-01,performing,2020-06-01,0,5,11,false,false
+000126167353,payment deferral,2024-03-01,in default,2024-05-01,12,0,0,false,
+648409086984,forbearance plan,2020-04-01,performing,2020-04-01,1,3,0,false,false
+818749986080,forbearance plan,2020-06-01,performing,2020-06-01,1,1,7,false,false
+000130648180,payment deferral,2024-07-01,in default,2024-09-01,9,0,0,false,
+436598667136,modification,2010-01-01,in default,2011-02-01,6,0,0,false,false
+261860703362,modification,2011-06-01,in default,2012-06-01,17,0,0,false,false
+399158034791,payment deferral,2021-10-01,in default,2021-11-01,3,1,1,false,false
+322407636470,forbearance plan,2022-02-01,performing,2022-02-01,0,6,0,false,false
+774700003082,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+780852595122,forbearance plan,2020-04-01,performing,2020-04-01,0,7,13,false,false
+780852595122,payment deferral,2021-09-01,performing,2021-09-01,17,0,0,false,false
+323725847859,modification,2010-07-01,in default,2011-07-01,9,0,0,true,true
+547133535639,payment deferral,2022-07-01,performing,2022-07-01,7,0,0,false,false
+000097491956,forbearance plan,2020-07-01,performing,2020-07-01,0,0,,false,false
+000128822510,modification,2025-03-01,in default,,10,0,,,
+598658700562,payment deferral,2020-09-01,in default,2020-11-01,4,0,0,false,false
+427199761735,modification,2010-05-01,in default,2011-05-01,22,0,0,false,true
+481142896460,payment deferral,2021-10-01,in default,2021-12-01,9,0,0,false,false
+769091787917,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+000131344493,forbearance plan,2023-04-01,in default,,2,9,15,,
+000131344493,modification,2025-09-01,in default,,6,,,,
+788563565059,modification,2022-03-01,in default,,7,0,2,,
+000098800012,payment deferral,2020-08-01,in default,2020-11-01,4,0,0,false,false
+202302361812,modification,2012-06-01,in default,,34,0,5,,
+609625740964,modification,2022-09-01,in default,2024-04-01,21,0,0,false,false
+773103023441,forbearance plan,2020-04-01,performing,2020-04-01,2,,,false,false
+774105147217,forbearance plan,2020-04-01,performing,2020-04-01,0,5,0,false,false
+742300582435,modification,2013-12-01,in default,2015-11-01,7,0,0,false,false
+706797390653,forbearance plan,2020-04-01,performing,2020-04-01,0,,,false,false
+712205235895,forbearance plan,2020-05-01,performing,2020-05-01,1,6,11,false,false
+846791783464,payment deferral,2021-11-01,in default,2022-01-01,6,0,0,false,false
+880140143983,modification,2014-05-01,in default,2016-01-01,17,0,0,false,false
+895471473538,forbearance plan,2020-04-01,performing,2020-04-01,0,7,0,false,false
+000100989917,forbearance plan,2020-10-01,performing,2020-10-01,0,0,0,false,false
+332965812861,modification,2014-12-01,in default,,5,1,2,,
+470817719070,modification,2015-01-01,in default,2016-01-01,7,0,0,false,false
+331102780361,forbearance plan,2020-09-01,performing,2020-09-01,0,6,0,false,false
+331102780361,payment deferral,2021-04-01,performing,2021-04-01,6,0,0,false,false
+921169773640,payment deferral,2020-08-01,in default,2020-10-01,3,0,,false,false
+000105364278,forbearance plan,2023-02-01,performing,2023-02-01,1,,,true,true
+000099111564,forbearance plan,2020-03-01,performing,2020-03-01,0,0,0,false,false
+000135099538,forbearance plan,2024-10-01,performing,2024-10-01,0,0,0,false,
+921168711194,forbearance plan,2020-09-01,performing,2020-09-01,0,0,,false,false
+964028258675,modification,2013-09-01,in default,2014-09-01,7,0,0,false,true
+153462152086,payment deferral,2020-10-01,performing,2020-10-01,5,,,false,false
+000098586403,forbearance plan,2020-03-01,performing,2020-03-01,0,0,0,false,true
+000098586403,payment deferral,2020-08-01,performing,2020-08-01,4,0,5,false,true
+181692871654,modification,2013-04-01,in default,,6,7,,,
+367039557480,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+286175632375,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+367838375418,modification,2010-02-01,in default,2011-02-01,10,0,0,false,true
+174077941207,modification,2025-12-01,in default,,5,,,,
+250802009014,modification,2012-08-01,in default,,5,0,0,,
+419774684147,forbearance plan,2020-04-01,performing,2020-04-01,0,1,7,false,true
+420100270435,payment deferral,2020-07-01,performing,2020-07-01,2,0,0,false,false
+535336700507,forbearance plan,2020-04-01,performing,2020-04-01,0,7,0,false,false
+701166606801,payment deferral,2023-03-01,in default,2023-05-01,13,0,0,false,false
+806879753732,modification,2022-03-01,in default,2023-03-01,21,0,0,false,
+000100915159,forbearance plan,2025-07-01,performing,2025-07-01,1,,,true,true
+000136530239,modification,2025-04-01,in default,,6,3,,,
+401336908793,modification,2018-07-01,in default,2019-07-01,3,0,0,false,false
+000124656211,forbearance plan,2024-06-01,performing,2024-06-01,0,0,0,false,
+836188503669,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+000124366667,payment deferral,2022-04-01,performing,2022-04-01,10,0,0,false,false
+145410983439,forbearance plan,2020-04-01,performing,2020-04-01,0,,,false,false
+805394133112,forbearance plan,2020-04-01,performing,2020-04-01,0,7,13,false,true
+000102155685,payment deferral,2021-10-01,performing,2021-10-01,5,0,0,false,false
+000099710901,modification,2024-05-01,in default,,10,2,0,,
+142026115561,modification,2012-10-01,in default,,10,1,1,,
+755026709780,modification,2008-04-01,in default,2016-01-01,4,2,1,false,false
+179278478234,modification,2011-08-01,in default,2012-12-01,5,0,0,false,false
+161377669165,forbearance plan,2020-10-01,in default,,2,9,2,,
+161377669165,modification,2020-03-01,in default,,5,2,8,,
+000097751637,forbearance plan,2020-05-01,performing,2020-05-01,0,0,0,false,false
+000098714092,forbearance plan,2020-04-01,performing,2020-04-01,0,7,0,false,false
+161088926508,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+833537262039,modification,2012-09-01,in default,2015-12-01,11,0,5,false,false
+953805465471,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+000098631870,forbearance plan,2020-04-01,performing,2020-04-01,0,7,13,false,true
+000097519532,forbearance plan,2020-09-01,performing,2020-09-01,0,0,0,false,false
+000098631870,payment deferral,2021-09-01,in default,2021-11-01,17,0,0,false,false
+396639195122,forbearance plan,2020-04-01,performing,2020-04-01,1,8,13,false,true
+393908933458,forbearance plan,2020-04-01,performing,2020-04-01,1,8,14,true,true
+396639195122,payment deferral,2021-07-01,in default,2021-09-01,13,0,0,false,false
+965006963845,modification,2024-09-01,in default,,10,0,0,,
+977332434876,forbearance plan,2020-08-01,performing,2020-08-01,0,7,13,false,true
+942142097836,payment deferral,2020-07-01,performing,2020-07-01,2,0,,false,false
+600476219756,forbearance plan,2020-09-01,performing,2020-09-01,0,,,false,false
+616708405372,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+154801658987,forbearance plan,2020-04-01,performing,2020-04-01,1,0,0,false,false
+351790270669,payment deferral,2024-05-01,performing,2024-05-01,2,2,0,true,true
+486518044317,modification,2004-10-01,in default,2005-10-01,5,0,0,false,false
+000105204384,forbearance plan,2021-08-01,performing,2021-08-01,1,8,13,true,true
+000105351871,forbearance plan,2021-08-01,performing,2021-08-01,0,0,0,false,false
+000136401510,forbearance plan,2025-07-01,performing,2025-07-01,1,,,true,true
+240229190526,modification,2010-05-01,in default,2011-05-01,6,0,0,false,false
+238309172943,modification,2020-07-01,in default,2024-12-01,8,7,13,false,
+488951724656,forbearance plan,2020-04-01,performing,2020-04-01,0,3,6,true,true
+608789628438,modification,2011-10-01,in default,,9,4,10,,
+293713487869,modification,2013-11-01,in default,2014-11-01,5,0,0,false,false
+274490559049,payment deferral,2021-05-01,performing,2021-05-01,5,0,0,false,false
+291991152633,forbearance plan,2020-04-01,performing,2020-04-01,0,0,,false,false
+397678189946,forbearance plan,2020-05-01,performing,2020-05-01,2,8,0,true,true
+516433763351,modification,2012-03-01,in default,2013-03-01,10,0,0,false,false
+614864384625,modification,2016-04-01,in default,,9,0,2,,
+868649753347,payment deferral,2020-07-01,performing,2020-07-01,3,0,0,false,false
+157617498297,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+765451913635,forbearance plan,2020-07-01,performing,2020-07-01,1,0,0,false,false
+621936795418,payment deferral,2021-07-01,performing,2021-07-01,11,0,0,false,false
+843497062723,payment deferral,2020-12-01,performing,2020-12-01,5,0,0,false,false
+531553748215,modification,2014-03-01,in default,2015-03-01,8,0,0,false,false
+761434189442,forbearance plan,2020-04-01,performing,2020-04-01,1,6,11,false,false
+000100856115,payment deferral,2021-08-01,performing,2021-08-01,3,0,0,false,false
+000135068629,modification,2025-02-01,in default,,15,,,,
+822238943849,payment deferral,2021-05-01,performing,2021-05-01,5,4,6,true,true
+000138956130,forbearance plan,2025-11-01,in default,,2,,,,
+000098986876,forbearance plan,2020-04-01,performing,2020-04-01,0,0,,false,false
+000124821974,payment deferral,2024-03-01,performing,2024-03-01,2,0,0,false,
+103951329682,forbearance plan,2020-04-01,performing,2020-04-01,0,4,9,false,false
+126108185613,forbearance plan,2020-04-01,in default,2023-05-01,6,4,7,false,false
+000097506672,forbearance plan,2022-02-01,performing,2022-02-01,0,,,false,false
+137665589404,forbearance plan,2020-04-01,performing,2020-04-01,1,1,0,true,true
+267534203155,modification,2007-01-01,in default,2008-11-01,5,1,0,false,false
+268009789756,payment deferral,2021-11-01,in default,2022-01-01,15,,,false,false
+510649547103,forbearance plan,2020-04-01,performing,2020-04-01,0,0,,false,false
+949687954835,modification,2018-10-01,in default,2019-10-01,8,0,0,false,false
+182038144861,modification,2011-03-01,in default,2012-03-01,5,0,0,false,false
+892479121001,modification,2010-04-01,in default,2011-04-01,8,0,0,false,false
+845414584283,payment deferral,2021-06-01,performing,2021-06-01,13,,,false,false
+619404878318,forbearance plan,2020-05-01,performing,2020-05-01,0,0,0,false,false
+000097678554,forbearance plan,2020-05-01,in default,,6,13,19,,
+000129764530,forbearance plan,2025-11-01,in default,,2,,,,
+251900521731,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+827003983820,payment deferral,2021-04-01,in default,2021-06-01,3,0,,false,false
+384740847414,forbearance plan,2020-06-01,performing,2020-06-01,0,0,0,false,
+504091877642,forbearance plan,2020-04-01,performing,2020-04-01,0,,,false,false
+485074738902,forbearance plan,2020-12-01,performing,2020-12-01,1,6,8,true,true
+801280136430,modification,2018-04-01,in default,2020-09-01,4,0,0,false,false
+106559287306,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+211816555682,modification,2013-08-01,in default,2014-08-01,4,0,0,false,false
+444015276009,forbearance plan,2020-05-01,performing,2020-05-01,0,5,0,true,true
+735278819834,forbearance plan,2020-06-01,performing,2020-06-01,1,0,0,false,false
+735278819834,payment deferral,2020-08-01,performing,2020-08-01,2,0,0,false,false
+836109789385,payment deferral,2020-08-01,in default,2020-12-01,3,0,0,true,true
+696410868660,modification,2010-03-01,in default,2017-12-01,13,0,4,false,
+704535641517,modification,2002-12-01,in default,,4,2,5,,
+806174719544,forbearance plan,2020-06-01,performing,2020-06-01,0,0,0,false,false
+305539686345,forbearance plan,2020-05-01,performing,2020-05-01,1,8,14,false,false
+305539686345,modification,2012-08-01,in default,2016-09-01,18,3,7,false,false
+000105230049,forbearance plan,2021-02-01,performing,2021-02-01,1,7,0,false,true
+116235158171,forbearance plan,2024-08-01,performing,2024-08-01,2,0,0,true,true
+840218519164,modification,2011-12-01,in default,,16,1,7,,
+000132683567,payment deferral,2025-02-01,in default,2025-04-01,3,0,,,
+000133123160,forbearance plan,2025-09-01,performing,2025-09-01,1,,,true,true
+469000724153,forbearance plan,2020-06-01,in default,2022-01-01,3,6,12,false,false
+442896913294,payment deferral,2023-02-01,performing,2023-02-01,2,0,0,false,false
+740659091046,forbearance plan,2020-05-01,performing,2020-05-01,0,,,false,false
+723412162605,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+386938926454,modification,2009-12-01,in default,2010-12-01,11,0,0,false,false
+536329575305,forbearance plan,2020-05-01,performing,2020-05-01,0,7,9,true,true
+880010277473,payment deferral,2020-10-01,performing,2020-10-01,4,0,0,false,false
+000098019751,forbearance plan,2020-06-01,performing,2020-06-01,0,1,0,false,false
+925149443425,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+105870510260,forbearance plan,2020-04-01,performing,2020-04-01,0,,,false,false
+823751651154,modification,2019-03-01,in default,,8,0,,,
+454458331819,modification,2019-06-01,in default,,5,0,0,,
+583589788600,forbearance plan,2020-07-01,performing,2020-07-01,1,0,0,false,false
+610656965860,modification,2011-05-01,in default,2013-03-01,6,2,0,false,false
+742757545122,forbearance plan,2020-04-01,performing,2020-04-01,0,,,false,false
+262411909791,modification,2010-11-01,in default,2013-08-01,8,0,3,false,false
+270153394924,forbearance plan,2020-04-01,performing,2020-04-01,1,0,0,false,false
+322614299177,payment deferral,2021-03-01,performing,2021-03-01,11,1,0,true,true
+551512116857,forbearance plan,2020-04-01,performing,2020-04-01,1,0,0,false,false
+668403698635,modification,2012-07-01,in default,2013-07-01,4,0,0,false,false
+305405545018,payment deferral,2021-08-01,in default,2021-11-01,13,0,0,false,false
+430624298020,modification,2010-11-01,in default,,14,1,3,,
+444718439370,modification,2010-02-01,in default,2011-02-01,3,0,0,false,false
+000098395641,forbearance plan,2020-04-01,performing,2020-04-01,0,0,,false,false
+000098433419,forbearance plan,2020-06-01,performing,2020-06-01,0,0,0,false,false
+000098667116,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,false,false
+000098433419,payment deferral,2020-10-01,performing,2020-10-01,2,0,,false,false
+000099228716,payment deferral,2021-03-01,performing,2021-03-01,11,0,0,false,false
+598658700562,forbearance plan,2020-04-01,performing,2020-04-01,0,0,0,true,true
+256650288891,modification,2005-04-01,in default,2006-04-01,5,0,0,false,false
+400398769040,modification,2002-11-01,in default,,8,3,9,,
+000099814915,forbearance plan,2020-04-01,performing,2020-04-01,,0,0,false,false

@@ -1,0 +1,107 @@
+field,table,class,lag_months,usable_as_feature,permitted_for,loans_restated,reason
+federal_funds_known_pct,economy_monthly,economy,0,true,"PD, LGD, EAD",0,value as it was published at the time (publication lag already applied in step 1.03)
+federal_funds_rate_pct,economy_monthly,economy,,false,none,0,revised series or change built from it: not known at the time; use the known-at column
+house_price_change_12m_pct,economy_monthly,economy,,false,none,0,revised series or change built from it: not known at the time; use the known-at column
+house_price_change_1m_pct,economy_monthly,economy,,false,none,0,revised series or change built from it: not known at the time; use the known-at column
+national_house_price_index_nsa,economy_monthly,economy,,false,none,0,revised series or change built from it: not known at the time; use the known-at column
+national_house_price_index_sa,economy_monthly,economy,,false,none,0,revised series or change built from it: not known at the time; use the known-at column
+national_hpi_known_sa,economy_monthly,economy,0,true,"PD, LGD, EAD",0,value as it was published at the time (publication lag already applied in step 1.03)
+new_loan_rate_pct,economy_monthly,economy,1,true,"PD, LGD, EAD",0,"built from the month's new Fannie Mae loans: known once the month closes; treatment: approved exception to the known-at rule, use the value from the month before"
+new_loans_count,economy_monthly,economy,1,true,"PD, LGD, EAD",0,"built from the month's new Fannie Mae loans: known once the month closes; treatment: approved exception to the known-at rule, use the value from the month before"
+unemployment_change_12m,economy_monthly,economy,,false,none,0,revised series or change built from it: not known at the time; use the known-at column
+unemployment_change_1m,economy_monthly,economy,,false,none,0,revised series or change built from it: not known at the time; use the known-at column
+unemployment_known_pct,economy_monthly,economy,0,true,"PD, LGD, EAD",0,value as it was published at the time (publication lag already applied in step 1.03)
+unemployment_missing,economy_monthly,economy,,false,none,0,revised series or change built from it: not known at the time; use the known-at column
+unemployment_rate_pct,economy_monthly,economy,,false,none,0,revised series or change built from it: not known at the time; use the known-at column
+month,economy_monthly,key,,false,none,0,date or state used to join economy data
+period,economy_monthly,key,,false,none,0,date or state used to join economy data
+quarter_label,economy_monthly,key,,false,none,0,date or state used to join economy data
+reporting_period,economy_monthly,key,,false,none,0,date or state used to join economy data
+year,economy_monthly,key,,false,none,0,date or state used to join economy data
+acquisition_quarter,loan_months,key,,false,none,0,identifier or month used to join tables
+loan_id,loan_months,key,,false,none,0,identifier or month used to join tables
+reporting_period,loan_months,key,,false,none,0,identifier or month used to join tables
+alt_delinquency_resolution,loan_months,monthly,1,true,"PD, LGD, EAD",0,monthly forbearance and modification field: use only the value from the month before
+alt_delinquency_resolution_count,loan_months,monthly,1,true,"PD, LGD, EAD",0,monthly forbearance and modification field: use only the value from the month before
+borrower_assistance_plan,loan_months,monthly,1,true,"PD, LGD, EAD",0,monthly forbearance and modification field: use only the value from the month before
+current_rate,loan_months,monthly,1,true,"PD, LGD, EAD",0,monthly monthly performance field: use only the value from the month before
+current_upb,loan_months,monthly,1,true,"PD, LGD, EAD",0,monthly monthly performance field: use only the value from the month before
+delinquency_months,loan_months,monthly,1,true,"PD, LGD, EAD",0,monthly monthly performance field: use only the value from the month before
+delinquency_status,loan_months,monthly,1,true,"PD, LGD, EAD",0,monthly monthly performance field: use only the value from the month before
+is_dpd_unknown,loan_months,monthly,1,true,"PD, LGD, EAD",0,monthly monthly performance field: use only the value from the month before
+loan_age,loan_months,monthly,1,true,"PD, LGD, EAD",0,monthly monthly performance field: use only the value from the month before
+maturity_date,loan_months,monthly,1,true,"PD, LGD, EAD",0,monthly monthly performance field: use only the value from the month before
+mod_non_interest_upb,loan_months,monthly,1,true,"PD, LGD, EAD",0,monthly forbearance and modification field: use only the value from the month before
+modification_flag,loan_months,monthly,1,true,"PD, LGD, EAD",0,monthly forbearance and modification field: use only the value from the month before
+months_to_amortization,loan_months,monthly,1,true,"PD, LGD, EAD",0,monthly monthly performance field: use only the value from the month before
+months_to_legal_maturity,loan_months,monthly,1,true,"PD, LGD, EAD",0,monthly monthly performance field: use only the value from the month before
+months_to_maturity,loan_months,monthly,1,true,"PD, LGD, EAD",0,monthly monthly performance field: use only the value from the month before
+payment_deferral_mod_event,loan_months,monthly,1,true,"PD, LGD, EAD",0,monthly forbearance and modification field: use only the value from the month before
+payment_history,loan_months,monthly,1,true,"PD, LGD, EAD",0,monthly monthly performance field: use only the value from the month before
+servicer_name,loan_months,monthly,1,true,"PD, LGD, EAD",0,monthly administrative field: use only the value from the month before
+total_deferral_amount,loan_months,monthly,1,true,"PD, LGD, EAD",0,monthly forbearance and modification field: use only the value from the month before
+total_principal,loan_months,monthly,1,true,"PD, LGD, EAD",0,monthly monthly performance field: use only the value from the month before
+asset_recovery_costs,loan_months,quarantined,,false,LGD only,0,"loss or recovery amount after default: used to measure realised loss, never as an input"
+credit_enhancement_proceeds,loan_months,quarantined,,false,LGD only,0,"loss or recovery amount after default: used to measure realised loss, never as an input"
+disposition_date,loan_months,quarantined,,false,none,0,"describes how or when the loan ended: part of the outcome, never an input"
+exit_reason,loan_months,quarantined,,false,none,0,"describes how or when the loan ended: part of the outcome, never an input"
+foreclosure_costs,loan_months,quarantined,,false,LGD only,0,"loss or recovery amount after default: used to measure realised loss, never as an input"
+foreclosure_date,loan_months,quarantined,,false,none,0,"describes how or when the loan ended: part of the outcome, never an input"
+foreclosure_writeoff,loan_months,quarantined,,false,none,0,"describes how or when the loan ended: part of the outcome, never an input"
+holding_taxes,loan_months,quarantined,,false,LGD only,0,"loss or recovery amount after default: used to measure realised loss, never as an input"
+last_paid_date,loan_months,quarantined,,false,none,0,"describes how or when the loan ended: part of the outcome, never an input"
+misc_holding_expenses,loan_months,quarantined,,false,LGD only,0,"loss or recovery amount after default: used to measure realised loss, never as an input"
+net_sales_proceeds,loan_months,quarantined,,false,LGD only,0,"loss or recovery amount after default: used to measure realised loss, never as an input"
+other_foreclosure_proceeds,loan_months,quarantined,,false,LGD only,0,"loss or recovery amount after default: used to measure realised loss, never as an input"
+preservation_repair_costs,loan_months,quarantined,,false,LGD only,0,"loss or recovery amount after default: used to measure realised loss, never as an input"
+principal_forgiveness,loan_months,quarantined,,false,none,0,"describes how or when the loan ended: part of the outcome, never an input"
+repurchase_make_whole_flag,loan_months,quarantined,,false,none,0,"describes how or when the loan ended: part of the outcome, never an input"
+repurchase_make_whole_proceeds,loan_months,quarantined,,false,LGD only,0,"loss or recovery amount after default: used to measure realised loss, never as an input"
+servicer_activity,loan_months,quarantined,,false,none,0,servicing activity flag is often set by default-related servicing actions: kept out as a precaution
+upb_at_removal,loan_months,quarantined,,false,none,0,"describes how or when the loan ended: part of the outcome, never an input"
+zero_balance_code,loan_months,quarantined,,false,none,0,"describes how or when the loan ended: part of the outcome, never an input"
+zero_balance_date,loan_months,quarantined,,false,none,0,"describes how or when the loan ended: part of the outcome, never an input"
+acquisition_quarter,loans,key,,false,none,0,identifier used to join tables
+loan_id,loans,key,,false,none,0,identifier used to join tables
+amortization_type,loans,origination,0,true,"PD, LGD, EAD",1,"known when the loan is approved; corrected later for 1 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+channel,loans,origination,0,true,"PD, LGD, EAD",32412,"known when the loan is approved; corrected later for 32,412 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+co_borrower_credit_score,loans,origination,0,true,"PD, LGD, EAD",642,"known when the loan is approved; corrected later for 642 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+credit_score,loans,origination,0,true,"PD, LGD, EAD",3249,"known when the loan is approved; corrected later for 3,249 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+dti,loans,origination,0,true,"PD, LGD, EAD",143,"known when the loan is approved; corrected later for 143 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+first_payment_date,loans,origination,0,true,"PD, LGD, EAD",3015,"known when the loan is approved; corrected later for 3,015 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+first_time_buyer,loans,origination,0,true,"PD, LGD, EAD",2543,"known when the loan is approved; corrected later for 2,543 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+high_balance_loan,loans,origination,0,true,"PD, LGD, EAD",2029,"known when the loan is approved; corrected later for 2,029 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+hltv_refi_option,loans,origination,0,true,"PD, LGD, EAD",0,known when the loan is approved
+interest_only,loans,origination,0,true,"PD, LGD, EAD",0,known when the loan is approved
+io_first_pi_date,loans,origination,0,true,"PD, LGD, EAD",0,known when the loan is approved
+loan_purpose,loans,origination,0,true,"PD, LGD, EAD",1072,"known when the loan is approved; corrected later for 1,072 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+loan_term,loans,origination,0,true,"PD, LGD, EAD",77,"known when the loan is approved; corrected later for 77 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+mi_pct,loans,origination,0,true,"PD, LGD, EAD",31412,"known when the loan is approved; corrected later for 31,412 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+mi_type,loans,origination,0,true,"PD, LGD, EAD",5204,"known when the loan is approved; corrected later for 5,204 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+msa,loans,origination,0,true,"PD, LGD, EAD",5577703,"known when the loan is approved; corrected later for 5,577,703 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+note_rate,loans,origination,0,true,"PD, LGD, EAD",245,"known when the loan is approved; corrected later for 245 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+num_borrowers,loans,origination,0,true,"PD, LGD, EAD",399,"known when the loan is approved; corrected later for 399 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+num_units,loans,origination,0,true,"PD, LGD, EAD",122,"known when the loan is approved; corrected later for 122 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+occupancy,loans,origination,0,true,"PD, LGD, EAD",695,"known when the loan is approved; corrected later for 695 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+orig_classic_fico,loans,origination,0,true,"PD, LGD, EAD",0,known when the loan is approved
+orig_cltv,loans,origination,0,true,"PD, LGD, EAD",3024,"known when the loan is approved; corrected later for 3,024 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+orig_date,loans,origination,0,true,"PD, LGD, EAD",15204,"known when the loan is approved; corrected later for 15,204 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+orig_ltv,loans,origination,0,true,"PD, LGD, EAD",30670,"known when the loan is approved; corrected later for 30,670 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+orig_upb,loans,origination,0,true,"PD, LGD, EAD",389,"known when the loan is approved; corrected later for 389 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+prepay_penalty,loans,origination,0,true,"PD, LGD, EAD",0,known when the loan is approved
+property_state,loans,origination,0,true,"PD, LGD, EAD",469,"known when the loan is approved; corrected later for 469 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+property_type,loans,origination,0,true,"PD, LGD, EAD",198,"known when the loan is approved; corrected later for 198 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+property_valuation_method,loans,origination,0,true,"PD, LGD, EAD",197,"known when the loan is approved; corrected later for 197 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+relocation_mortgage,loans,origination,0,true,"PD, LGD, EAD",171,"known when the loan is approved; corrected later for 171 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+seller_name,loans,origination,0,true,"PD, LGD, EAD",5637956,"known when the loan is approved; corrected later for 5,637,956 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+special_eligibility_program,loans,origination,0,true,"PD, LGD, EAD",637,"known when the loan is approved; corrected later for 637 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+zip3,loans,origination,0,true,"PD, LGD, EAD",14276,"known when the loan is approved; corrected later for 14,276 loans (full population): loans holds the corrected value, which could leak if the correction was made after the loan went bad; treatment: stays usable (user decision), check the as-of value before final model use"
+house_price_index_known_sa,state_house_prices_monthly,economy,0,true,"PD, LGD, EAD",0,value as it was published at the time (publication lag already applied in step 1.03)
+house_price_index_sa,state_house_prices_monthly,economy,,false,none,0,revised series or change built from it: not known at the time; use the known-at column
+interpolated,state_house_prices_monthly,economy,,false,none,0,revised series or change built from it: not known at the time; use the known-at column
+known_quarter_label,state_house_prices_monthly,key,,false,none,0,date or state used to join economy data
+month,state_house_prices_monthly,key,,false,none,0,date or state used to join economy data
+period,state_house_prices_monthly,key,,false,none,0,date or state used to join economy data
+quarter_label,state_house_prices_monthly,key,,false,none,0,date or state used to join economy data
+state,state_house_prices_monthly,key,,false,none,0,date or state used to join economy data
+year,state_house_prices_monthly,key,,false,none,0,date or state used to join economy data

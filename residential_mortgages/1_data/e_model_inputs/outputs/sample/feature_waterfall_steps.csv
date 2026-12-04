@@ -1,0 +1,10 @@
+stage,name,fields_in,removed,added,fields_out,grouped_reasons
+1,Fields in the Fannie Mae glossary,118,0,0,118,the 118 fields Fannie Mae documents
+2,"Not in the files (positions 114-118, added in 2026)",118,5,0,113,added to the glossary in 2026 (5)
+3,"Not loaded (identifier, administrative, empty, duplicate)",113,41,0,72,not loaded: empty (33); not loaded: administrative (6); not loaded: identifier (2)
+4,"Keys and dates kept to join, not features",72,2,0,70,identifier or month used to join tables (2)
+5,Quarantined for leakage (loss fields kept for LGD measurement only),70,19,0,51,"outcome or loss field (10); outcome or loss field: kept to measure LGD, never an input (9)"
+6,Monthly fields: usable only as last month's value,51,0,0,51,none removed: allowed only as last month's value
+7,"Screened out: mostly blank, weak, repeating another field, or segmentation only (era shift reviewed)",51,22,0,29,"weak (IV < 0.02) (8); segmentation only (6); repeats another field (4); mostly blank (4); reviewed, not removed: unstable across eras (max era PSI > 0.25) (5), kept with treatment and checked by era"
+8,Derived features and known-at economy data added,29,0,26,55,added: derived in step 1.22 (15); added: known-at economy data (step 1.03) (6); added: derived in step 1.19 (3); added: built at load (2)
+9,Final feature set,55,0,0,55,""

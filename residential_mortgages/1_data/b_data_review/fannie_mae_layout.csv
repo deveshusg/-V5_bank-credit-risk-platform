@@ -1,0 +1,119 @@
+position,glossary_name,short_description,in_files,loaded_as,not_loaded_reason
+1,Reference Pool ID,Unique identifier for a CRT reference pool.,yes,,identifier
+2,Loan Identifier,Unique identifier linking each loan across origination and monthly records.,yes,"loans.loan_id, loan_months.loan_id",
+3,Monthly Reporting Period,Calendar month and year of the servicer performance snapshot.,yes,loan_months.reporting_period,
+4,Channel,Origination delivery channel (retail or correspondent or broker).,yes,loans.channel,
+5,Seller Name,Entity that originally delivered the mortgage loan to Fannie Mae.,yes,loans.seller_name,
+6,Servicer Name,Primary servicer managing the loan in the reporting month.,yes,loan_months.servicer_name,
+7,Master Servicer,Master servicer entity name for CRT pools (Fannie Mae).,yes,,administrative
+8,Original Interest Rate,Annual interest rate stated on the original mortgage note.,yes,loans.note_rate,
+9,Current Interest Rate,Interest rate in effect for the reporting period installment.,yes,loan_months.current_rate,
+10,Original UPB,Original principal balance stated on the note at origination.,yes,loans.orig_upb,
+11,UPB at Issuance,Unpaid principal balance as of the CRT pool cut-off date.,yes,,empty
+12,Current Actual UPB,Outstanding unpaid principal balance reported for the month (masked first six months).,yes,loan_months.current_upb,
+13,Original Loan Term,Scheduled number of monthly payments at loan origination.,yes,loans.loan_term,
+14,Origination Date,Month and year the mortgage note was signed.,yes,loans.orig_date,
+15,First Payment Date,Month and year the first scheduled monthly payment is due.,yes,loans.first_payment_date,
+16,Loan Age,Number of calendar months elapsed since loan origination.,yes,loan_months.loan_age,
+17,Remaining Months to Legal Maturity,Months left until the contractual maturity date.,yes,loan_months.months_to_legal_maturity,
+18,Remaining Months To Maturity,Estimated months left until the balance reaches zero accounting for prepayments.,yes,loan_months.months_to_maturity,
+19,Maturity Date,Scheduled final payment month and year under current loan terms.,yes,loan_months.maturity_date,
+20,Original Loan to Value Ratio (LTV),Ratio of original first-lien balance to property value at origination.,yes,loans.orig_ltv,
+21,Original Combined Loan to Value Ratio (CLTV),Ratio of all known liens at origination to property value.,yes,loans.orig_cltv,
+22,Number of Borrowers,Count of borrowers obligated to repay the mortgage.,yes,loans.num_borrowers,
+23,Debt-To-Income (DTI),Ratio of total monthly borrower debt obligations to monthly income at origination.,yes,loans.dti,
+24,Borrower Credit Score at Origination,Representative Classic FICO score of the primary borrower at origination.,yes,loans.credit_score,
+25,Co-Borrower Credit Score at Origination,Representative Classic FICO score of the secondary borrower at origination.,yes,loans.co_borrower_credit_score,
+26,First Time Home Buyer Indicator,Flag indicating whether a borrower qualifies as a first-time homebuyer.,yes,loans.first_time_buyer,
+27,Loan Purpose,Origination purpose (purchase or rate-term refinance or cash-out refinance).,yes,loans.loan_purpose,
+28,Property Type,Collateral property classification such as single-family or condo or PUD.,yes,loans.property_type,
+29,Number of Units,Count of residential dwelling units in the mortgaged property.,yes,loans.num_units,
+30,Occupancy Status,Borrower occupancy type at origination (principal or second home or investor).,yes,loans.occupancy,
+31,Property State,Two-letter US state or territory code of the mortgaged property.,yes,loans.property_state,
+32,Metropolitan Statistical Area (MSA) or Metropolitan Statistical Division Area (MSDA),OMB metropolitan statistical or division code where the property sits.,yes,loans.msa,
+33,Zip Code Short,First three digits of the mortgaged property postal ZIP code.,yes,loans.zip3,
+34,Mortgage Insurance Percentage,Percentage of loan balance covered by primary mortgage insurance.,yes,loans.mi_pct,
+35,Amortization Type,Rate structure at origination (fixed-rate or adjustable-rate).,yes,loans.amortization_type,
+36,Prepayment Penalty Indicator,Flag indicating whether the loan carries a prepayment penalty.,yes,loans.prepay_penalty,
+37,Interest Only Loan Indicator,Flag indicating whether the loan begins with an interest-only period.,yes,loans.interest_only,
+38,Interest Only First Principal And Interest Payment Date,First month an interest-only loan begins amortizing principal and interest.,yes,loans.io_first_pi_date,
+39,Months to Amortization,Remaining months until an interest-only loan begins principal amortization.,yes,loan_months.months_to_amortization,
+40,Current Loan Delinquency Status,Reported months past due as text (00 current or XX unknown or 99 capped).,yes,loan_months.delinquency_status,
+41,Loan Payment History,Trailing 24-month string of monthly delinquency codes.,yes,loan_months.payment_history,
+42,Modification Flag,Indicator showing whether the loan has been legally modified.,yes,loan_months.modification_flag,
+43,Mortgage Insurance Cancellation Indicator,Status indicating whether mortgage insurance has been cancelled since origination.,yes,,administrative
+44,Zero Balance Code,Code giving the reason the loan balance dropped to zero or left the pool.,yes,loan_months.zero_balance_code,
+45,Zero Balance Effective Date,Month and year the loan balance fell to zero or exited.,yes,loan_months.zero_balance_date,
+46,UPB at the Time of Removal,Unpaid principal balance remaining when the loan exited the pool.,yes,loan_months.upb_at_removal,
+47,Repurchase Date,Date a reversed credit event repurchase occurred for a CRT loan.,yes,,administrative
+48,Scheduled Principal Current,Scheduled monthly principal due on the loan (CAS only).,yes,,empty
+49,Total Principal Current,Change in reported unpaid principal balance from the prior month.,yes,loan_months.total_principal,
+50,Unscheduled Principal Current,Principal collected above the scheduled payment amount (CAS only).,yes,,empty
+51,Last Paid Installment Date,Due date of the most recent installment collected before default resolution.,yes,loan_months.last_paid_date,
+52,Foreclosure Date,Month and year the legal foreclosure action completed.,yes,loan_months.foreclosure_date,
+53,Disposition Date,Month and year Fannie Mae ended its property interest via sale or settlement.,yes,loan_months.disposition_date,
+54,Foreclosure Costs,Legal and bankruptcy expenses incurred to take title and maintain utilities.,yes,loan_months.foreclosure_costs,
+55,Property Preservation and Repair Costs,Costs to secure and maintain or repair the foreclosed property.,yes,loan_months.preservation_repair_costs,
+56,Asset Recovery Costs,Eviction and relocation and deed-in-lieu costs after foreclosure.,yes,loan_months.asset_recovery_costs,
+57,Miscellaneous Holding Expenses and Credits,HOA dues and insurance and rental credits while holding REO property.,yes,loan_months.misc_holding_expenses,
+58,Associated Taxes for Holding Property,Property taxes paid while holding the foreclosed asset.,yes,loan_months.holding_taxes,
+59,Net Sales Proceeds,Cash received from property disposition net of allowable selling expenses.,yes,loan_months.net_sales_proceeds,
+60,Credit Enhancement Proceeds,Recoveries from mortgage insurance claims or lender recourse agreements.,yes,loan_months.credit_enhancement_proceeds,
+61,Repurchase Make Whole Proceeds,Proceeds received from lender repurchase or make-whole settlements.,yes,loan_months.repurchase_make_whole_proceeds,
+62,Other Foreclosure Proceeds,Other post-foreclosure recoveries such as borrower redemption proceeds.,yes,loan_months.other_foreclosure_proceeds,
+63,Modification-Related Non-Interest Bearing UPB,Non-interest-bearing principal balance created by a loan modification.,yes,loan_months.mod_non_interest_upb,
+64,Principal Forgiveness Amount,Permanent principal reduction granted to the borrower in a modification.,yes,loan_months.principal_forgiveness,
+65,Original List Start Date,Initial date an REO property was listed for sale in CRT disclosures.,yes,,empty
+66,Original List Price,Initial asking price for a foreclosed property in CRT disclosures.,yes,,empty
+67,Current List Start Date,Latest listing start date for an REO property in CRT disclosures.,yes,,empty
+68,Current List Price,Latest asking price for an REO property in CRT disclosures.,yes,,empty
+69,Borrower Credit Score At Issuance,Primary borrower Equifax score as of CRT deal issuance.,yes,,empty
+70,Co-Borrower Credit Score At Issuance,Co-borrower Equifax score as of CRT deal issuance.,yes,,empty
+71,Borrower Credit Score Current,Latest available Equifax score for the primary borrower in CRT deals.,yes,,empty
+72,Co-Borrower Credit Score Current,Latest available Equifax score for the co-borrower in CRT deals.,yes,,empty
+73,Mortgage Insurance Type,Party paying the mortgage insurance premium (borrower or lender or enterprise).,yes,loans.mi_type,
+74,Servicing Activity Indicator,Flag marking a primary servicer or sub-servicer change during the month.,yes,loan_months.servicer_activity,
+75,Current Period Modification Loss Amount,Monthly modification loss amount calculated under CRT deal rules.,yes,,empty
+76,Cumulative Modification Loss Amount,Cumulative modification loss amount calculated under CRT deal rules.,yes,,empty
+77,Current Period Credit Event Net Gain or Loss,Monthly realized credit-event gain or loss under CRT deal rules.,yes,,empty
+78,Cumulative Credit Event Net Gain or Loss,Cumulative realized credit-event gain or loss under CRT deal rules.,yes,,empty
+79,Special Eligibility Program,Affordable or targeted refinance program flag (such as HomeReady or HFA).,yes,loans.special_eligibility_program,
+80,Foreclosure Principal Write-off Amount,Uncollectable principal written off under state foreclosure statutes of limitations.,yes,loan_months.foreclosure_writeoff,
+81,Relocation Mortgage Indicator,Flag indicating a mortgage made under an employer relocation program.,yes,loans.relocation_mortgage,
+82,Zero Balance Code Change Date,Date of the latest change to the zero balance code in CRT files.,yes,,administrative
+83,Loan Holdback Indicator,Flag showing whether a CRT loan is temporarily held back from removal.,yes,,administrative
+84,Loan Holdback Effective Date,Date of the most recent CRT loan holdback status change.,yes,,administrative
+85,Delinquent Accrued Interest,Lost accrued interest for a credit event under CRT deal rules.,yes,,empty
+86,Property Valuation Method,Method used to establish property value at origination (such as appraisal or waiver).,yes,loans.property_valuation_method,
+87,High Balance Loan Indicator,Flag showing whether original UPB exceeds the baseline conforming limit.,yes,loans.high_balance_loan,
+88,ARM Initial Fixed-Rate Period <= 5 YR Indicator,Flag showing an ARM initial fixed period of five years or less (CIRT only).,yes,,empty
+89,ARM Product Type,ARM fixed-period and adjustment-frequency and term descriptor (CIRT only).,yes,,empty
+90,Initial Fixed-Rate Period,Months before the first interest rate reset on an ARM (CIRT only).,yes,,empty
+91,Interest Rate Adjustment Frequency,Months between scheduled rate resets after the initial ARM period (CIRT only).,yes,,empty
+92,Next Interest Rate Adjustment Date,Month and year of the next scheduled ARM rate reset (CIRT only).,yes,,empty
+93,Next Payment Change Date,Month and year of the next scheduled ARM payment change (CIRT only).,yes,,empty
+94,Index,Benchmark interest rate index governing ARM rate resets (CIRT only).,yes,,empty
+95,ARM Cap Structure,Combined initial and periodic and lifetime rate cap string for an ARM (CIRT only).,yes,,empty
+96,Initial Interest Rate Cap Up Percent,Maximum upward rate change at the first ARM reset (CIRT only).,yes,,empty
+97,Periodic Interest Rate Cap Up Percent,Maximum upward rate change at subsequent ARM resets (CIRT only).,yes,,empty
+98,Lifetime Interest Rate Cap Up Percent,Maximum upward rate change over the life of an ARM (CIRT only).,yes,,empty
+99,Mortgage Margin,Spread added to the ARM index to set the reset interest rate (CIRT only).,yes,,empty
+100,ARM Balloon Indicator,Flag indicating whether an adjustable-rate loan has a balloon payment (CIRT only).,yes,,empty
+101,ARM Plan Number,Standardized Fannie Mae ARM plan code (CIRT only).,yes,,empty
+102,Borrower Assistance Plan,Active loss-mitigation workout plan type such as forbearance or repayment or trial.,yes,loan_months.borrower_assistance_plan,
+103,High Loan to Value (HLTV) Refinance Option Indicator,Flag indicating refinancing under Fannie Mae's HLTV refinance program.,yes,loans.hltv_refi_option,
+104,Deal Name,Series issuance title for a CRT transaction.,yes,,identifier
+105,Repurchase Make Whole Proceeds Flag,Flag showing whether Fannie Mae received repurchase or make-whole proceeds.,yes,loan_months.repurchase_make_whole_flag,
+106,Alternative Delinquency Resolution,Payment deferral or disaster deferral resolution indicator for the month.,yes,loan_months.alt_delinquency_resolution,
+107,Alternative Delinquency Resolution Count,Cumulative count of alternative delinquency resolutions reported for the loan.,yes,loan_months.alt_delinquency_resolution_count,
+108,Total Deferral Amount,Total non-interest-bearing principal balance deferred under payment deferrals.,yes,loan_months.total_deferral_amount,
+109,Payment Deferral Modification Event Indicator,Flag indicating whether a payment deferral triggered a CRT modification event.,yes,loan_months.payment_deferral_mod_event,
+110,Interest Bearing UPB,Current UPB minus non-interest-bearing modification and deferral amounts (CRT only).,yes,,empty
+111,Origination Classic FICO®,Lowest representative Classic FICO score across all borrowers at origination.,yes,loans.orig_classic_fico,
+112,Issuance Classic FICO®,Lowest borrower Classic FICO score as of CRT deal issuance.,yes,,empty
+113,Current Classic FICO®,Lowest current Classic FICO score across borrowers in CRT files.,yes,,empty
+114,Origination VantageScore® 4.0,Lowest representative VantageScore 4.0 across all borrowers at origination (added 2026).,no,,
+115,Issuance VantageScore® 4.0,Lowest borrower VantageScore 4.0 as of CRT deal issuance (added 2026).,no,,
+116,Current VantageScore® 4.0,Lowest current VantageScore 4.0 across borrowers in CRT files (added 2026).,no,,
+117,Pricing Indicator,Indicator showing whether Classic FICO or VantageScore 4.0 priced the loan (added 2026).,no,,
+118,Origination Fannie Score™,Average representative Fannie Score across borrowers at origination (added 2026).,no,,

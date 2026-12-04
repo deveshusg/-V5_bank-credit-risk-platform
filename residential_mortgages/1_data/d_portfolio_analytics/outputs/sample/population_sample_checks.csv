@@ -1,0 +1,2 @@
+population,defaults,rows_known,loans,default_rate_12m,ci_low_95_loan_clustered,ci_high_95_loan_clustered,gap_to_first_row,inside_first_row_interval
+sample database,702,78051,16357,0.008994119229734405,0.008257509066480194,0.009730729392988616,0.0,true

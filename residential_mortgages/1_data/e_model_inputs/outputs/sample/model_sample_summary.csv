@@ -1,0 +1,10 @@
+sample,split,rows,events,rate_or_mean,measure
+EAD,out_of_time,107,,0.976498536942305,mean balance at default / 12 months before
+EAD,test,162,,0.9751290611029895,mean balance at default / 12 months before
+EAD,train,426,,0.9791963530517883,mean balance at default / 12 months before
+LGD,out_of_time,71,2,0.005207767960917023,mean loss rate
+LGD,test,165,57,0.1626286528460556,mean loss rate
+LGD,train,436,144,0.15075545538380364,mean loss rate
+PD,out_of_time,72130,574,0.00795785387494801,default rate
+PD,test,17218,163,0.009466837031014055,default rate
+PD,train,42251,433,0.010248278147262787,default rate

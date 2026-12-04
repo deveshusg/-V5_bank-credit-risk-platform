@@ -1,0 +1,41 @@
+horizon,months,state,share,start_month,note
+start,0,current,0.9803132938187976,2025-12-01,if monthly rates stay the same
+start,0,1 behind,0.010160880609652836,2025-12-01,if monthly rates stay the same
+start,0,2 behind,0.0010584250635055038,2025-12-01,if monthly rates stay the same
+start,0,3+ behind under relief,0.0,2025-12-01,if monthly rates stay the same
+start,0,in default,0.00846740050804403,2025-12-01,if monthly rates stay the same
+start,0,paid off,0.0,2025-12-01,if monthly rates stay the same
+start,0,credit exit,0.0,2025-12-01,if monthly rates stay the same
+start,0,other exit,0.0,2025-12-01,if monthly rates stay the same
+after 6 months,6,current,0.9036720499173703,2025-12-01,if monthly rates stay the same
+after 6 months,6,1 behind,0.009637214315042065,2025-12-01,if monthly rates stay the same
+after 6 months,6,2 behind,0.002028758863654404,2025-12-01,if monthly rates stay the same
+after 6 months,6,3+ behind under relief,0.0006626925161747609,2025-12-01,if monthly rates stay the same
+after 6 months,6,in default,0.009649339496447607,2025-12-01,if monthly rates stay the same
+after 6 months,6,paid off,0.07315046588554244,2025-12-01,if monthly rates stay the same
+after 6 months,6,credit exit,0.0008600187122425665,2025-12-01,if monthly rates stay the same
+after 6 months,6,other exit,0.00033946029352605327,2025-12-01,if monthly rates stay the same
+after 12 months,12,current,0.8341709036460453,2025-12-01,if monthly rates stay the same
+after 12 months,12,1 behind,0.00890928206387334,2025-12-01,if monthly rates stay the same
+after 12 months,12,2 behind,0.0018852660095140799,2025-12-01,if monthly rates stay the same
+after 12 months,12,3+ behind under relief,0.0009040500331175563,2025-12-01,if monthly rates stay the same
+after 12 months,12,in default,0.010835426132605436,2025-12-01,if monthly rates stay the same
+after 12 months,12,paid off,0.1407692658019735,2025-12-01,if monthly rates stay the same
+after 12 months,12,credit exit,0.001854001317232561,2025-12-01,if monthly rates stay the same
+after 12 months,12,other exit,0.0006718049956383912,2025-12-01,if monthly rates stay the same
+after 24 months,24,current,0.71172039632919,2025-12-01,if monthly rates stay the same
+after 24 months,24,1 behind,0.0076022636877149125,2025-12-01,if monthly rates stay the same
+after 24 months,24,2 behind,0.0016109496351154157,2025-12-01,if monthly rates stay the same
+after 24 months,24,3+ behind under relief,0.0008997267338656864,2025-12-01,if monthly rates stay the same
+after 24 months,24,in default,0.011735558771623543,2025-12-01,if monthly rates stay the same
+after 24 months,24,paid off,0.26105024488097833,2025-12-01,if monthly rates stay the same
+after 24 months,24,credit exit,0.00407534562461162,2025-12-01,if monthly rates stay the same
+after 24 months,24,other exit,0.0013055143369006918,2025-12-01,if monthly rates stay the same
+after 36 months,36,current,0.6078468544854184,2025-12-01,if monthly rates stay the same
+after 36 months,36,1 behind,0.006492213875390941,2025-12-01,if monthly rates stay the same
+after 36 months,36,2 behind,0.0013758862511407347,2025-12-01,if monthly rates stay the same
+after 36 months,36,3+ behind under relief,0.0007833007778481734,2025-12-01,if monthly rates stay the same
+after 36 months,36,in default,0.011407449021516677,2025-12-01,if monthly rates stay the same
+after 36 months,36,paid off,0.3638627034101384,2025-12-01,if monthly rates stay the same
+after 36 months,36,credit exit,0.006349164239455222,2025-12-01,if monthly rates stay the same
+after 36 months,36,other exit,0.001882427939092164,2025-12-01,if monthly rates stay the same

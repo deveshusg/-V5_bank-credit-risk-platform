@@ -1,0 +1,4 @@
+loan_group,loans,median_credit_score,median_orig_ltv,median_dti,median_note_rate,share_ever_defaulted,known_outcome_rows,known_outcome_defaults,default_rate_12m_where_known
+left out: outcome always censored,293,767.0,80.0,39.0,6.624,0.0,0,0,
+left out: never performing at a December,625,756.0,73.0,35.0,5.625,0.0208,0,0,
+kept: PD development population,16357,759.0,75.0,34.0,4.75,0.037720853457235436,78051,702,0.008994119229734405

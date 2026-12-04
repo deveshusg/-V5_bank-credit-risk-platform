@@ -1,0 +1,6 @@
+step,stage,loans,loans_dropped,orig_balance,snapshot_rows,rows_dropped,snapshot_balance,reason_for_drop
+1,All loans,17275,,3783343000.0,83985,,14895730829.709888,
+2,With a first payment date,17275,0,3783343000.0,83985,0,14895730829.710052,no first payment date
+3,Performing in at least one December snapshot,16650,-625,3630142000.0,82774,-1211,14688303536.040024,"never performing at a December: written after the last December, or in default or probation at every December (rows: in default or probation at the snapshot)"
+4,With a known 12-month outcome,16357,-293,3531829000.0,78051,-4723,13662215553.300013,"outcome censored: other exit, stopped reporting, or 12 months not over by the cut"
+5,PD development population,16357,0,3531829000.0,78051,0,13662215553.300013,other exclusion reason

@@ -1,0 +1,11 @@
+measure,value,note
+long_run_average_target,0.009657604347397314,Basel CRE36.82 development train LRA across 21 mature December snapshots (2000-2020)
+long_run_average_dev_book,0.009678112280701813,"informational development-period book LRA (train+test, 2000-2020) reconciled to default_rate_history"
+long_run_average_all_years,0.009039426043775875,"informational all-years mature book LRA (2000-2024, 25 Decembers) reconciled to default_rate_summary"
+intercept_shift_k,-0.07808376496478056,additive logit intercept shift applied to score_only Platt model on development train mature Decembers
+achieved_average_pre_floor,0.009657604347397309,equal-weight average of yearly development train mean pre-floor TTC PD (2000-2020)
+achieved_average_post_floor,0.009657604347397309,equal-weight average of yearly development train mean floored TTC PD (2000-2020)
+years_used,21.0,development mature December years with 12-month outcome (2000-2020)
+years_all_mature,25.0,all mature December years with 12-month outcome (2000-2024)
+rows_floored,0.0,"performing book rows with pre-floor TTC PD below 0.05% (0 of 186,099)"
+pd_floor,0.0005,Basel Framework CRE32.58 retail mortgage PD floor (0.05%); capital PD is set per grade in Step 2.6

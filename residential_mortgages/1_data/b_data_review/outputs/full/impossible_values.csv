@@ -1,0 +1,9 @@
+rule_name,table_name,field,rule_description,rows_evaluated,violation_count,violation_share,min_violating_value,max_violating_value
+current_upb_negative,loan_months,current_upb,current_upb < 0,3314482912,0,0.0,,
+credit_score_out_of_range,loans,credit_score,credit_score < 300 OR credit_score > 850,57423610,0,0.0,,
+dti_out_of_range,loans,dti,dti <= 0 OR dti > 100,56832066,391,6.879918812031222e-06,0.0,0.0
+loan_term_out_of_range,loans,loan_term,loan_term < 60 OR loan_term > 480,57597528,2,3.472371244821479e-08,36.0,48.0
+note_rate_out_of_range,loans,note_rate,note_rate <= 0 OR note_rate > 20,57597523,0,0.0,,
+cltv_below_ltv,loans,orig_cltv,orig_cltv < orig_ltv,57290802,6323,0.00011036675660431495,4.0,96.0
+ltv_out_of_range,loans,orig_ltv,orig_ltv <= 0 OR orig_ltv > 150,57597517,0,0.0,,
+orig_upb_non_positive,loans,orig_upb,orig_upb <= 0,57597528,0,0.0,,

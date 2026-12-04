@@ -1,0 +1,4 @@
+_agent/
+data/
+.venv/
+__pycache__/

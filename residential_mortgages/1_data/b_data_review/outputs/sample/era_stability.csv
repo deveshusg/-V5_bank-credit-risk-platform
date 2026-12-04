@@ -1,0 +1,43 @@
+era,era_start_year,era_end_year,reference_era,field,field_type,era_loans,reference_loans,band_count,empty_bands_in_era,psi,stability_band,top_shift_band
+early_2000s,2000,2003,recovery,credit_score,numeric_decile,4056,6029,11,0,0.542926107191677,major_shift (>0.25),band_01 (<= 693)
+early_2000s,2000,2003,recovery,dti,numeric_decile,4056,6029,11,0,0.3993133396546957,major_shift (>0.25),band_11 (<BLANK>)
+early_2000s,2000,2003,recovery,loan_purpose,categorical,4056,6029,4,0,0.13936849967116044,moderate_shift (0.10-0.25),P
+early_2000s,2000,2003,recovery,note_rate,numeric_decile,4056,6029,11,6,6.689319379590602,major_shift (>0.25),band_10 (> 4.875)
+early_2000s,2000,2003,recovery,occupancy,categorical,4056,6029,3,0,0.02574102146064386,stable (<0.10),I
+early_2000s,2000,2003,recovery,orig_ltv,numeric_decile,4056,6029,11,2,0.03838419292843818,stable (<0.10),band_10 (> 95)
+early_2000s,2000,2003,recovery,orig_upb,numeric_decile,4056,6029,11,1,1.2574908135810596,major_shift (>0.25),band_10 (> 403000)
+boom,2004,2006,recovery,credit_score,numeric_decile,1311,6029,11,0,0.4939610263097967,major_shift (>0.25),band_01 (<= 693)
+boom,2004,2006,recovery,dti,numeric_decile,1311,6029,11,0,0.5938582323208865,major_shift (>0.25),band_11 (<BLANK>)
+boom,2004,2006,recovery,loan_purpose,categorical,1311,6029,4,0,0.11999926240189152,moderate_shift (0.10-0.25),C
+boom,2004,2006,recovery,note_rate,numeric_decile,1311,6029,11,7,7.154167012860313,major_shift (>0.25),band_10 (> 4.875)
+boom,2004,2006,recovery,occupancy,categorical,1311,6029,3,0,0.01665397380567713,stable (<0.10),I
+boom,2004,2006,recovery,orig_ltv,numeric_decile,1311,6029,11,2,0.08793872838604527,stable (<0.10),band_10 (> 95)
+boom,2004,2006,recovery,orig_upb,numeric_decile,1311,6029,11,1,0.37813117482524927,major_shift (>0.25),band_10 (> 403000)
+crisis,2007,2009,recovery,credit_score,numeric_decile,1524,6029,11,0,0.09247945559141461,stable (<0.10),band_01 (<= 693)
+crisis,2007,2009,recovery,dti,numeric_decile,1524,6029,11,0,0.31243263158401213,major_shift (>0.25),band_10 (> 45)
+crisis,2007,2009,recovery,loan_purpose,categorical,1524,6029,4,1,0.11104931636287405,moderate_shift (0.10-0.25),C
+crisis,2007,2009,recovery,note_rate,numeric_decile,1524,6029,11,4,4.747509760128072,major_shift (>0.25),band_10 (> 4.875)
+crisis,2007,2009,recovery,occupancy,categorical,1524,6029,3,0,0.011424992093681781,stable (<0.10),I
+crisis,2007,2009,recovery,orig_ltv,numeric_decile,1524,6029,11,2,0.07637477059803392,stable (<0.10),band_10 (> 95)
+crisis,2007,2009,recovery,orig_upb,numeric_decile,1524,6029,11,1,0.01645248500308194,stable (<0.10),"band_08 (280000, 333000]"
+recovery,2010,2019,recovery,credit_score,numeric_decile,6029,6029,11,0,0.0,stable (<0.10),band_01 (<= 693)
+recovery,2010,2019,recovery,dti,numeric_decile,6029,6029,11,0,0.0,stable (<0.10),band_01 (<= 20)
+recovery,2010,2019,recovery,loan_purpose,categorical,6029,6029,4,1,0.0,stable (<0.10),C
+recovery,2010,2019,recovery,note_rate,numeric_decile,6029,6029,11,1,0.0,stable (<0.10),band_01 (<= 3.25)
+recovery,2010,2019,recovery,occupancy,categorical,6029,6029,3,0,0.0,stable (<0.10),I
+recovery,2010,2019,recovery,orig_ltv,numeric_decile,6029,6029,11,2,0.0,stable (<0.10),band_01 (<= 46)
+recovery,2010,2019,recovery,orig_upb,numeric_decile,6029,6029,11,1,0.0,stable (<0.10),band_01 (<= 90000)
+pandemic,2020,2021,recovery,credit_score,numeric_decile,2880,6029,11,1,0.008842349993113442,stable (<0.10),band_11 (<BLANK>)
+pandemic,2020,2021,recovery,dti,numeric_decile,2880,6029,11,1,0.026943671800234246,stable (<0.10),band_10 (> 45)
+pandemic,2020,2021,recovery,loan_purpose,categorical,2880,6029,4,1,0.12535921572614286,moderate_shift (0.10-0.25),P
+pandemic,2020,2021,recovery,note_rate,numeric_decile,2880,6029,11,1,2.8924239856055016,major_shift (>0.25),band_01 (<= 3.25)
+pandemic,2020,2021,recovery,occupancy,categorical,2880,6029,3,0,0.019488840066650436,stable (<0.10),I
+pandemic,2020,2021,recovery,orig_ltv,numeric_decile,2880,6029,11,2,0.08399781517593939,stable (<0.10),"band_06 (75, 80]"
+pandemic,2020,2021,recovery,orig_upb,numeric_decile,2880,6029,11,1,0.1486987194259074,moderate_shift (0.10-0.25),band_01 (<= 90000)
+rate_rises,2022,2025,recovery,credit_score,numeric_decile,1475,6029,11,0,0.012113684446420444,stable (<0.10),"band_08 (790, 798]"
+rate_rises,2022,2025,recovery,dti,numeric_decile,1475,6029,11,1,0.1773652051958516,moderate_shift (0.10-0.25),band_10 (> 45)
+rate_rises,2022,2025,recovery,loan_purpose,categorical,1475,6029,4,1,0.27359421502147035,major_shift (>0.25),R
+rate_rises,2022,2025,recovery,note_rate,numeric_decile,1475,6029,11,1,2.447001523455556,major_shift (>0.25),band_10 (> 4.875)
+rate_rises,2022,2025,recovery,occupancy,categorical,1475,6029,3,0,0.023946809006377287,stable (<0.10),S
+rate_rises,2022,2025,recovery,orig_ltv,numeric_decile,1475,6029,11,2,0.11554933425084415,moderate_shift (0.10-0.25),band_10 (> 95)
+rate_rises,2022,2025,recovery,orig_upb,numeric_decile,1475,6029,11,1,0.26926070977025457,major_shift (>0.25),band_10 (> 403000)

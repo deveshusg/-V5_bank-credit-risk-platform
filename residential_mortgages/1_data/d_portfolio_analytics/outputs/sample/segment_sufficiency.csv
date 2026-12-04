@@ -1,0 +1,283 @@
+split,segment,year,rows,defaults,years_observed,meets_5_years_observation,years_with_20_defaults
+first_time_buyer,N,2000,307,1,25,true,11
+first_time_buyer,N,2001,981,8,25,true,11
+first_time_buyer,N,2002,1606,3,25,true,11
+first_time_buyer,N,2003,2426,11,25,true,11
+first_time_buyer,N,2004,2448,15,25,true,11
+first_time_buyer,N,2005,2438,11,25,true,11
+first_time_buyer,N,2006,2456,15,25,true,11
+first_time_buyer,N,2007,2533,37,25,true,11
+first_time_buyer,N,2008,2667,94,25,true,11
+first_time_buyer,N,2009,2739,63,25,true,11
+first_time_buyer,N,2010,2751,54,25,true,11
+first_time_buyer,N,2011,2751,48,25,true,11
+first_time_buyer,N,2012,2689,28,25,true,11
+first_time_buyer,N,2013,2714,20,25,true,11
+first_time_buyer,N,2014,2730,14,25,true,11
+first_time_buyer,N,2015,2810,20,25,true,11
+first_time_buyer,N,2016,2901,19,25,true,11
+first_time_buyer,N,2017,2983,11,25,true,11
+first_time_buyer,N,2018,3059,9,25,true,11
+first_time_buyer,N,2019,3137,19,25,true,11
+first_time_buyer,N,2020,3499,29,25,true,11
+first_time_buyer,N,2021,3780,16,25,true,11
+first_time_buyer,N,2022,3860,22,25,true,11
+first_time_buyer,N,2023,3784,18,25,true,11
+first_time_buyer,N,2024,3748,22,25,true,11
+first_time_buyer,Y,2000,53,0,25,true,0
+first_time_buyer,Y,2001,91,1,25,true,0
+first_time_buyer,Y,2002,105,2,25,true,0
+first_time_buyer,Y,2003,98,0,25,true,0
+first_time_buyer,Y,2004,132,1,25,true,0
+first_time_buyer,Y,2005,155,1,25,true,0
+first_time_buyer,Y,2006,171,1,25,true,0
+first_time_buyer,Y,2007,193,4,25,true,0
+first_time_buyer,Y,2008,226,4,25,true,0
+first_time_buyer,Y,2009,238,6,25,true,0
+first_time_buyer,Y,2010,250,1,25,true,0
+first_time_buyer,Y,2011,267,2,25,true,0
+first_time_buyer,Y,2012,289,1,25,true,0
+first_time_buyer,Y,2013,346,1,25,true,0
+first_time_buyer,Y,2014,413,3,25,true,0
+first_time_buyer,Y,2015,458,1,25,true,0
+first_time_buyer,Y,2016,514,6,25,true,0
+first_time_buyer,Y,2017,612,1,25,true,0
+first_time_buyer,Y,2018,710,6,25,true,0
+first_time_buyer,Y,2019,779,13,25,true,0
+first_time_buyer,Y,2020,707,11,25,true,0
+first_time_buyer,Y,2021,734,1,25,true,0
+first_time_buyer,Y,2022,821,10,25,true,0
+first_time_buyer,Y,2023,899,9,25,true,0
+first_time_buyer,Y,2024,956,8,25,true,0
+first_time_buyer,blank,2000,1,0,14,true,0
+first_time_buyer,blank,2001,1,0,14,true,0
+first_time_buyer,blank,2002,1,0,14,true,0
+first_time_buyer,blank,2005,2,0,14,true,0
+first_time_buyer,blank,2006,3,0,14,true,0
+first_time_buyer,blank,2007,5,0,14,true,0
+first_time_buyer,blank,2008,5,0,14,true,0
+first_time_buyer,blank,2009,4,0,14,true,0
+first_time_buyer,blank,2010,4,0,14,true,0
+first_time_buyer,blank,2011,4,1,14,true,0
+first_time_buyer,blank,2012,2,0,14,true,0
+first_time_buyer,blank,2013,2,0,14,true,0
+first_time_buyer,blank,2014,2,0,14,true,0
+first_time_buyer,blank,2015,1,0,14,true,0
+high_ltv_over_90,no,2000,299,1,25,true,13
+high_ltv_over_90,no,2001,932,7,25,true,13
+high_ltv_over_90,no,2002,1541,3,25,true,13
+high_ltv_over_90,no,2003,2359,9,25,true,13
+high_ltv_over_90,no,2004,2432,14,25,true,13
+high_ltv_over_90,no,2005,2462,11,25,true,13
+high_ltv_over_90,no,2006,2502,16,25,true,13
+high_ltv_over_90,no,2007,2596,33,25,true,13
+high_ltv_over_90,no,2008,2754,91,25,true,13
+high_ltv_over_90,no,2009,2841,60,25,true,13
+high_ltv_over_90,no,2010,2882,52,25,true,13
+high_ltv_over_90,no,2011,2891,48,25,true,13
+high_ltv_over_90,no,2012,2824,27,25,true,13
+high_ltv_over_90,no,2013,2842,20,25,true,13
+high_ltv_over_90,no,2014,2872,15,25,true,13
+high_ltv_over_90,no,2015,2935,20,25,true,13
+high_ltv_over_90,no,2016,3059,22,25,true,13
+high_ltv_over_90,no,2017,3171,12,25,true,13
+high_ltv_over_90,no,2018,3264,11,25,true,13
+high_ltv_over_90,no,2019,3337,21,25,true,13
+high_ltv_over_90,no,2020,3633,32,25,true,13
+high_ltv_over_90,no,2021,3962,15,25,true,13
+high_ltv_over_90,no,2022,4087,23,25,true,13
+high_ltv_over_90,no,2023,4052,19,25,true,13
+high_ltv_over_90,no,2024,4034,25,25,true,13
+high_ltv_over_90,yes,2000,62,0,25,true,0
+high_ltv_over_90,yes,2001,141,2,25,true,0
+high_ltv_over_90,yes,2002,171,2,25,true,0
+high_ltv_over_90,yes,2003,165,2,25,true,0
+high_ltv_over_90,yes,2004,148,2,25,true,0
+high_ltv_over_90,yes,2005,133,1,25,true,0
+high_ltv_over_90,yes,2006,128,0,25,true,0
+high_ltv_over_90,yes,2007,135,8,25,true,0
+high_ltv_over_90,yes,2008,144,7,25,true,0
+high_ltv_over_90,yes,2009,140,9,25,true,0
+high_ltv_over_90,yes,2010,123,3,25,true,0
+high_ltv_over_90,yes,2011,131,3,25,true,0
+high_ltv_over_90,yes,2012,156,2,25,true,0
+high_ltv_over_90,yes,2013,220,1,25,true,0
+high_ltv_over_90,yes,2014,273,2,25,true,0
+high_ltv_over_90,yes,2015,334,1,25,true,0
+high_ltv_over_90,yes,2016,356,3,25,true,0
+high_ltv_over_90,yes,2017,424,0,25,true,0
+high_ltv_over_90,yes,2018,505,4,25,true,0
+high_ltv_over_90,yes,2019,579,11,25,true,0
+high_ltv_over_90,yes,2020,573,8,25,true,0
+high_ltv_over_90,yes,2021,552,2,25,true,0
+high_ltv_over_90,yes,2022,594,9,25,true,0
+high_ltv_over_90,yes,2023,631,8,25,true,0
+high_ltv_over_90,yes,2024,670,5,25,true,0
+loan_purpose,cash-out refinance,2000,60,0,25,true,5
+loan_purpose,cash-out refinance,2001,304,3,25,true,5
+loan_purpose,cash-out refinance,2002,555,1,25,true,5
+loan_purpose,cash-out refinance,2003,866,5,25,true,5
+loan_purpose,cash-out refinance,2004,897,5,25,true,5
+loan_purpose,cash-out refinance,2005,918,4,25,true,5
+loan_purpose,cash-out refinance,2006,939,11,25,true,5
+loan_purpose,cash-out refinance,2007,995,21,25,true,5
+loan_purpose,cash-out refinance,2008,1052,56,25,true,5
+loan_purpose,cash-out refinance,2009,1096,31,25,true,5
+loan_purpose,cash-out refinance,2010,1110,31,25,true,5
+loan_purpose,cash-out refinance,2011,1080,29,25,true,5
+loan_purpose,cash-out refinance,2012,974,16,25,true,5
+loan_purpose,cash-out refinance,2013,911,8,25,true,5
+loan_purpose,cash-out refinance,2014,897,7,25,true,5
+loan_purpose,cash-out refinance,2015,912,13,25,true,5
+loan_purpose,cash-out refinance,2016,913,7,25,true,5
+loan_purpose,cash-out refinance,2017,929,9,25,true,5
+loan_purpose,cash-out refinance,2018,955,2,25,true,5
+loan_purpose,cash-out refinance,2019,964,7,25,true,5
+loan_purpose,cash-out refinance,2020,1019,13,25,true,5
+loan_purpose,cash-out refinance,2021,1131,8,25,true,5
+loan_purpose,cash-out refinance,2022,1188,12,25,true,5
+loan_purpose,cash-out refinance,2023,1135,5,25,true,5
+loan_purpose,cash-out refinance,2024,1093,7,25,true,5
+loan_purpose,purchase,2000,242,1,25,true,0
+loan_purpose,purchase,2001,423,3,25,true,0
+loan_purpose,purchase,2002,513,3,25,true,0
+loan_purpose,purchase,2003,536,2,25,true,0
+loan_purpose,purchase,2004,597,5,25,true,0
+loan_purpose,purchase,2005,664,3,25,true,0
+loan_purpose,purchase,2006,729,2,25,true,0
+loan_purpose,purchase,2007,795,11,25,true,0
+loan_purpose,purchase,2008,881,16,25,true,0
+loan_purpose,purchase,2009,833,17,25,true,0
+loan_purpose,purchase,2010,829,11,25,true,0
+loan_purpose,purchase,2011,845,12,25,true,0
+loan_purpose,purchase,2012,865,5,25,true,0
+loan_purpose,purchase,2013,950,5,25,true,0
+loan_purpose,purchase,2014,1092,7,25,true,0
+loan_purpose,purchase,2015,1213,4,25,true,0
+loan_purpose,purchase,2016,1330,13,25,true,0
+loan_purpose,purchase,2017,1537,2,25,true,0
+loan_purpose,purchase,2018,1735,9,25,true,0
+loan_purpose,purchase,2019,1829,18,25,true,0
+loan_purpose,purchase,2020,1681,17,25,true,0
+loan_purpose,purchase,2021,1632,7,25,true,0
+loan_purpose,purchase,2022,1786,14,25,true,0
+loan_purpose,purchase,2023,1909,19,25,true,0
+loan_purpose,purchase,2024,2020,14,25,true,0
+loan_purpose,rate-term refinance,2000,59,0,25,true,2
+loan_purpose,rate-term refinance,2001,346,3,25,true,2
+loan_purpose,rate-term refinance,2002,643,1,25,true,2
+loan_purpose,rate-term refinance,2003,1119,4,25,true,2
+loan_purpose,rate-term refinance,2004,1083,6,25,true,2
+loan_purpose,rate-term refinance,2005,1010,5,25,true,2
+loan_purpose,rate-term refinance,2006,960,3,25,true,2
+loan_purpose,rate-term refinance,2007,939,9,25,true,2
+loan_purpose,rate-term refinance,2008,963,26,25,true,2
+loan_purpose,rate-term refinance,2009,1050,21,25,true,2
+loan_purpose,rate-term refinance,2010,1064,13,25,true,2
+loan_purpose,rate-term refinance,2011,1095,10,25,true,2
+loan_purpose,rate-term refinance,2012,1139,8,25,true,2
+loan_purpose,rate-term refinance,2013,1200,8,25,true,2
+loan_purpose,rate-term refinance,2014,1155,3,25,true,2
+loan_purpose,rate-term refinance,2015,1143,4,25,true,2
+loan_purpose,rate-term refinance,2016,1171,5,25,true,2
+loan_purpose,rate-term refinance,2017,1128,1,25,true,2
+loan_purpose,rate-term refinance,2018,1078,4,25,true,2
+loan_purpose,rate-term refinance,2019,1122,7,25,true,2
+loan_purpose,rate-term refinance,2020,1506,10,25,true,2
+loan_purpose,rate-term refinance,2021,1751,2,25,true,2
+loan_purpose,rate-term refinance,2022,1707,6,25,true,2
+loan_purpose,rate-term refinance,2023,1639,3,25,true,2
+loan_purpose,rate-term refinance,2024,1591,9,25,true,2
+loan_purpose,refinance (unspecified),2002,1,0,18,true,0
+loan_purpose,refinance (unspecified),2003,3,0,18,true,0
+loan_purpose,refinance (unspecified),2004,3,0,18,true,0
+loan_purpose,refinance (unspecified),2005,3,0,18,true,0
+loan_purpose,refinance (unspecified),2006,2,0,18,true,0
+loan_purpose,refinance (unspecified),2007,2,0,18,true,0
+loan_purpose,refinance (unspecified),2008,2,0,18,true,0
+loan_purpose,refinance (unspecified),2009,2,0,18,true,0
+loan_purpose,refinance (unspecified),2010,2,0,18,true,0
+loan_purpose,refinance (unspecified),2011,2,0,18,true,0
+loan_purpose,refinance (unspecified),2012,2,0,18,true,0
+loan_purpose,refinance (unspecified),2013,1,0,18,true,0
+loan_purpose,refinance (unspecified),2014,1,0,18,true,0
+loan_purpose,refinance (unspecified),2015,1,0,18,true,0
+loan_purpose,refinance (unspecified),2016,1,0,18,true,0
+loan_purpose,refinance (unspecified),2017,1,0,18,true,0
+loan_purpose,refinance (unspecified),2018,1,0,18,true,0
+loan_purpose,refinance (unspecified),2019,1,0,18,true,0
+occupancy,investor,2000,20,0,25,true,0
+occupancy,investor,2001,63,1,25,true,0
+occupancy,investor,2002,107,0,25,true,0
+occupancy,investor,2003,148,1,25,true,0
+occupancy,investor,2004,147,1,25,true,0
+occupancy,investor,2005,139,1,25,true,0
+occupancy,investor,2006,139,1,25,true,0
+occupancy,investor,2007,159,4,25,true,0
+occupancy,investor,2008,179,9,25,true,0
+occupancy,investor,2009,176,3,25,true,0
+occupancy,investor,2010,212,4,25,true,0
+occupancy,investor,2011,243,2,25,true,0
+occupancy,investor,2012,257,3,25,true,0
+occupancy,investor,2013,277,4,25,true,0
+occupancy,investor,2014,299,1,25,true,0
+occupancy,investor,2015,310,2,25,true,0
+occupancy,investor,2016,308,3,25,true,0
+occupancy,investor,2017,310,1,25,true,0
+occupancy,investor,2018,338,1,25,true,0
+occupancy,investor,2019,340,0,25,true,0
+occupancy,investor,2020,344,3,25,true,0
+occupancy,investor,2021,330,3,25,true,0
+occupancy,investor,2022,334,3,25,true,0
+occupancy,investor,2023,340,1,25,true,0
+occupancy,investor,2024,337,2,25,true,0
+occupancy,principal residence,2000,322,1,25,true,12
+occupancy,principal residence,2001,974,8,25,true,12
+occupancy,principal residence,2002,1552,5,25,true,12
+occupancy,principal residence,2003,2309,9,25,true,12
+occupancy,principal residence,2004,2351,15,25,true,12
+occupancy,principal residence,2005,2365,11,25,true,12
+occupancy,principal residence,2006,2395,14,25,true,12
+occupancy,principal residence,2007,2474,35,25,true,12
+occupancy,principal residence,2008,2615,89,25,true,12
+occupancy,principal residence,2009,2691,65,25,true,12
+occupancy,principal residence,2010,2669,49,25,true,12
+occupancy,principal residence,2011,2654,49,25,true,12
+occupancy,principal residence,2012,2592,25,25,true,12
+occupancy,principal residence,2013,2637,16,25,true,12
+occupancy,principal residence,2014,2692,16,25,true,12
+occupancy,principal residence,2015,2802,19,25,true,12
+occupancy,principal residence,2016,2946,22,25,true,12
+occupancy,principal residence,2017,3127,11,25,true,12
+occupancy,principal residence,2018,3270,14,25,true,12
+occupancy,principal residence,2019,3409,32,25,true,12
+occupancy,principal residence,2020,3683,37,25,true,12
+occupancy,principal residence,2021,4002,14,25,true,12
+occupancy,principal residence,2022,4177,29,25,true,12
+occupancy,principal residence,2023,4183,26,25,true,12
+occupancy,principal residence,2024,4212,27,25,true,12
+occupancy,second home,2000,19,0,25,true,0
+occupancy,second home,2001,36,0,25,true,0
+occupancy,second home,2002,53,0,25,true,0
+occupancy,second home,2003,67,1,25,true,0
+occupancy,second home,2004,82,0,25,true,0
+occupancy,second home,2005,91,0,25,true,0
+occupancy,second home,2006,96,1,25,true,0
+occupancy,second home,2007,98,2,25,true,0
+occupancy,second home,2008,104,0,25,true,0
+occupancy,second home,2009,114,1,25,true,0
+occupancy,second home,2010,124,2,25,true,0
+occupancy,second home,2011,125,0,25,true,0
+occupancy,second home,2012,131,1,25,true,0
+occupancy,second home,2013,148,1,25,true,0
+occupancy,second home,2014,154,0,25,true,0
+occupancy,second home,2015,157,0,25,true,0
+occupancy,second home,2016,161,0,25,true,0
+occupancy,second home,2017,158,0,25,true,0
+occupancy,second home,2018,161,0,25,true,0
+occupancy,second home,2019,167,0,25,true,0
+occupancy,second home,2020,179,0,25,true,0
+occupancy,second home,2021,182,0,25,true,0
+occupancy,second home,2022,170,0,25,true,0
+occupancy,second home,2023,160,0,25,true,0
+occupancy,second home,2024,155,1,25,true,0

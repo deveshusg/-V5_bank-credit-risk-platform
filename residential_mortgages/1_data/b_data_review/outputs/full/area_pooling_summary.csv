@@ -1,0 +1,3 @@
+field,total_loans,distinct_raw_values,small_raw_values_under_1000,small_raw_values_share_of_groups,loans_in_small_raw_values,loans_in_small_raw_values_share,loans_in_blank_or_00000,loans_in_blank_or_00000_share,loans_pooled_stage1,loans_pooled_stage1_share,final_pooled_groups,final_groups_under_1000_excl_national,national_rest_loans,national_rest_share
+msa,57597528,461,46,0.09978308026030369,17899,0.00031075986455529825,5659132,0.09825303613724533,5677031,0.09856379600180064,467,0,138,2.395936158926821e-06
+zip3,57597528,1001,130,0.12987012987012986,13524,0.00023480174357482842,2,3.472371244821479e-08,13524,0.00023480174357482842,875,0,7676,0.00013326960837624837

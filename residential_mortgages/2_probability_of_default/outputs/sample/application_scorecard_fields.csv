@@ -1,0 +1,28 @@
+field,catalogue_status,came_back_from_112b,iv,spearman_r,kept,reason_dropped,coefficient,std_error,p_value,vif
+credit_score,approved_pd_application,false,1.4718015974805976,-0.0969043266847813,true,,-0.7859930428744732,0.09385790061735408,5.555897988229788e-17,1.2566278749510553
+note_rate,approved_pd_application,false,0.5747348122084357,0.055810784408371825,true,,-0.6031042825369488,0.16180194679238846,0.00019344770750666748,1.2205635302892177
+co_borrower_credit_score,rescreened_repeating,true,0.5539495240922911,-0.0837636854851263,true,,-0.33019865992440606,0.13272737944558527,0.012853739562473859,1.753868866880666
+dti,approved_pd_application,false,0.41366631435952406,0.04983371372361114,true,,-0.550928725677782,0.16640541078225804,0.0009304227613408699,1.0708302210360436
+orig_cltv,rescreened_repeating,true,0.19932887388906204,0.034254200874339814,true,,-0.8644524290554031,0.2199196652571478,8.467615649650301e-05,1.1280724387024268
+loan_purpose,approved_pd_application,false,0.06955765376435798,,true,,-0.7875141606176949,0.31505772206884,0.01243381936867852,1.1246824395496002
+num_borrowers,approved_pd_application,false,0.05891659872404649,-0.020791476606414883,true,,-0.9219081514291758,0.40138074253833383,0.021627784085866446,1.594906586904455
+orig_upb,approved_pd_application,false,0.025972745266255585,0.01051879763440562,true,,-2.8966853283143927,0.6201357022503662,2.996629050203352e-06,1.1315450892080983
+orig_ltv,approved_pd_application,false,0.15481018690245002,0.030687082080277435,false,correlated with orig_cltv,,,,
+mi_type,approved_pd_application,false,0.10318295070517886,,false,correlated with orig_cltv,,,,
+mi_pct,rescreened_repeating,true,0.10318192941479497,-0.0032982950017526116,false,correlated with mi_type,,,,
+property_valuation_method,approved_pd_application,false,0.05966660453724639,,false,not significant,-4.9119545556201745,2.528631210141863,0.052072370566300395,1.0485030977195662
+property_type,approved_pd_application,false,0.03400375749607191,,false,not significant,-0.6070022658381339,0.5547414656787528,0.2738639879671362,1.0338104817503406
+occupancy,rescreened_weak,true,0.02566496527958683,,false,not significant,-1.0839223051071534,1.169951458364555,0.3542029451098495,1.0136641190061269
+property_state,approved_pd_application,false,0.023548831041789828,,false,not significant,-0.41533517000438686,0.5784378667274402,0.4727393984772629,1.0253218985760761
+orig_classic_fico,rescreened_repeating,true,0.023339938568214577,-0.0797230839637859,false,not significant,-0.14421239945986228,0.710072158585658,0.8390604556477191,1.137108254714762
+interest_only,approved_pd_application,false,0.006643729912627471,,false,weak,,,,
+channel,approved_pd_application,false,0.0061132780650471575,,false,weak,,,,
+high_balance_loan,approved_pd_application,false,0.002720041385313259,,false,weak,,,,
+special_eligibility_program,rescreened_weak,true,0.0014600608243166043,,false,weak,,,,
+relocation_mortgage,rescreened_weak,true,0.0009968588460643835,,false,weak,,,,
+first_time_buyer,rescreened_weak,true,0.0003766159301767075,,false,weak,,,,
+amortization_type,rescreened_weak,true,0.0,,false,weak,,,,
+hltv_refi_option,rescreened_weak,true,0.0,,false,weak,,,,
+loan_term,approved_pd_application,false,0.0,0.03483994941437765,false,weak,,,,
+num_units,rescreened_weak,true,0.0,-0.004138900103654495,false,weak,,,,
+prepay_penalty,rescreened_weak,true,0.0,,false,weak,,,,

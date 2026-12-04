@@ -1,0 +1,107 @@
+field,table,group,class,lag_months,permitted_use,fill_rate,information_value,monotonic,max_era_psi,vif,impossible_value_count,blank_vs_filled_ratio,treatment_note,status
+federal_funds_known_pct,economy_monthly,economy,economy,0,"PD behavioural, LGD, EAD",,,,,,0,,use the known-at value,approved
+national_hpi_known_sa,economy_monthly,economy,economy,0,"PD behavioural, LGD, EAD",,,,,,0,,use the known-at value,approved
+unemployment_known_pct,economy_monthly,economy,economy,0,"PD behavioural, LGD, EAD",,,,,,0,,use the known-at value,approved
+current_rate,loan_months,monthly performance,monthly,1,"PD behavioural, LGD, EAD",0.9872904118231526,,,,,0,,use the value from the month before,approved
+current_upb,loan_months,monthly performance,monthly,1,"PD behavioural, LGD, EAD",0.9999999722430316,,,,,0,,use the value from the month before,approved
+delinquency_months,loan_months,monthly performance,monthly,1,"PD behavioural, LGD, EAD",0.9908268963927986,,,,,0,,use the value from the month before,approved
+delinquency_status,loan_months,monthly performance,monthly,1,"PD behavioural, LGD, EAD",1.0,,,,,0,,use the value from the month before,approved
+is_dpd_unknown,loan_months,monthly performance,monthly,1,"PD behavioural, LGD, EAD",1.0,,,,,0,,use the value from the month before,approved
+loan_age,loan_months,monthly performance,monthly,1,"PD behavioural, LGD, EAD",0.9872775175045068,,,,,0,,use the value from the month before,approved
+maturity_date,loan_months,monthly performance,monthly,1,"PD behavioural, LGD, EAD",0.9872255534426025,,,,,0,,use the value from the month before,approved
+modification_flag,loan_months,forbearance and modification,monthly,1,"PD behavioural, LGD, EAD",0.9872888529073296,,,,,0,,use the value from the month before,approved
+months_to_legal_maturity,loan_months,monthly performance,monthly,1,"PD behavioural, LGD, EAD",0.9872255537443088,,,,,0,,use the value from the month before,approved
+months_to_maturity,loan_months,monthly performance,monthly,1,"PD behavioural, LGD, EAD",0.9725265998075397,,,,,0,,use the value from the month before,approved
+payment_deferral_mod_event,loan_months,forbearance and modification,monthly,1,"PD behavioural, LGD, EAD",1.0,,,,,0,,use the value from the month before,approved
+house_price_index_known_sa,state_house_prices_monthly,economy,economy,0,"PD behavioural, LGD, EAD",,,,,,0,,use the known-at value,approved
+new_loan_rate_pct,economy_monthly,economy,economy,1,"PD behavioural, LGD, EAD",,,,,,0,,use the value from the month before (approved exception to the known-at rule),approved with treatment
+new_loans_count,economy_monthly,economy,economy,1,"PD behavioural, LGD, EAD",,,,,,0,,use the value from the month before (approved exception to the known-at rule),approved with treatment
+alt_delinquency_resolution,loan_months,forbearance and modification,monthly,1,"PD behavioural, LGD, EAD",0.32259285587213105,,,,,0,,use the value from the month before; blank kept as its own band (68% blank),approved with treatment
+borrower_assistance_plan,loan_months,forbearance and modification,monthly,1,"PD behavioural, LGD, EAD",0.32259285587213105,,,,,0,,use the value from the month before; blank kept as its own band (68% blank),approved with treatment
+mod_non_interest_upb,loan_months,forbearance and modification,monthly,1,"PD behavioural, LGD, EAD",0.014364494837518256,,,,,0,,use the value from the month before; blank kept as its own band (99% blank),approved with treatment
+payment_history,loan_months,monthly performance,monthly,1,"PD behavioural, LGD, EAD",0.31904267504881734,,,,,0,,use the value from the month before; blank kept as its own band (68% blank),approved with treatment
+servicer_name,loan_months,administrative,monthly,1,segmentation only,0.9776297096981584,,,,,0,,use the value from the month before; servicer names change with transfers; use for segments only,approved with treatment
+total_principal,loan_months,monthly performance,monthly,1,"PD behavioural, LGD, EAD",0.3143876259864508,,,,,0,,use the value from the month before; blank kept as its own band (69% blank),approved with treatment
+channel,loans,origination,origination,0,"PD application, PD behavioural, LGD, EAD",1.0,0.038033132885523,no,,,0,,"corrected after delivery for 32,412 loans (full population): check the as-of value before final model use",approved with treatment
+credit_score,loans,origination,origination,0,"PD application, PD behavioural, LGD, EAD",0.9969804606892156,0.8556385892639528,yes,0.5010295382385772,136.74813097051668,0,1.8598156550809837,"overlaps other fields (VIF 137): keep one per group; mix shifted between eras (PSI 0.50): check by era; very strong on its own (IV 0.86): confirm it is not leaking; corrected after delivery for 3,249 loans (full population): check the as-of value before final model use",approved with treatment
+dti,loans,origination,origination,0,"PD application, PD behavioural, LGD, EAD",0.9867101588109823,0.33100842765750804,yes,0.48813865928325684,1.1538548694345665,391,1.317592574406509,391 impossible values: treat as blank; mix shifted between eras (PSI 0.49): check by era; corrected after delivery for 143 loans (full population): check the as-of value before final model use,approved with treatment
+first_payment_date,loans,origination,origination,0,segmentation only,1.0,0.5942168483535463,no,,,0,,"stands for the vintage (when the loan was written), not borrower risk",approved with treatment
+first_time_buyer,loans,origination,origination,0,"PD application, PD behavioural, LGD, EAD",0.9996657495439735,0.04712669195021924,no,,,0,,"corrected after delivery for 2,543 loans (full population): check the as-of value before final model use",approved with treatment
+loan_purpose,loans,origination,origination,0,"PD application, PD behavioural, LGD, EAD",1.0,0.0725293025081415,no,0.3174373268915743,,0,,"mix shifted between eras (PSI 0.32): check by era; corrected after delivery for 1,072 loans (full population): check the as-of value before final model use",approved with treatment
+loan_term,loans,origination,origination,0,"PD application, PD behavioural, LGD, EAD",1.0,0.17693339000135286,yes,,1.8170380841388747,2,,2 impossible values: treat as blank; corrected after delivery for 77 loans (full population): check the as-of value before final model use,approved with treatment
+mi_type,loans,origination,origination,0,"PD application, PD behavioural, LGD, EAD",0.20785353843658014,0.17332526703680257,no,,,0,0.402701172149349,"blank kept as its own band (79% blank); corrected after delivery for 5,204 loans (full population): check the as-of value before final model use",approved with treatment
+msa,loans,origination,origination,0,segmentation only,1.0,0.08625050304605462,no,,,0,,too many small areas; use the pooled groups of step 1.11a for segments,approved with treatment
+note_rate,loans,origination,origination,0,"PD application, PD behavioural, LGD, EAD",0.9999999131907189,0.18034310447378568,no,6.6398671184933695,10.250030940330378,0,,overlaps other fields (VIF 10): keep one per group; mix shifted between eras (PSI 6.64): check by era; corrected after delivery for 245 loans (full population): check the as-of value before final model use,approved with treatment
+num_borrowers,loans,origination,origination,0,"PD application, PD behavioural, LGD, EAD",0.9998290378017612,0.17391381712921458,no,,2.7314695561159166,0,,corrected after delivery for 399 loans (full population): check the as-of value before final model use,approved with treatment
+orig_date,loans,origination,origination,0,segmentation only,1.0,0.5934634938429811,no,,,0,,"stands for the vintage (when the loan was written), not borrower risk",approved with treatment
+orig_ltv,loans,origination,origination,0,"PD application, PD behavioural, LGD, EAD",0.9999998090195815,0.266272258666112,no,0.1043155524213738,57.7424533705303,0,,"overlaps other fields (VIF 58): keep one per group; corrected after delivery for 30,670 loans (full population): check the as-of value before final model use",approved with treatment
+property_state,loans,origination,origination,0,"PD application, PD behavioural, LGD, EAD",1.0,0.08822901693046857,no,,,0,,corrected after delivery for 469 loans (full population): check the as-of value before final model use,approved with treatment
+property_valuation_method,loans,origination,origination,0,"PD application, PD behavioural, LGD, EAD",0.35619181434314334,0.1561506763782844,no,,,0,0.5357775270282573,blank kept as its own band (64% blank); corrected after delivery for 197 loans (full population): check the as-of value before final model use,approved with treatment
+seller_name,loans,origination,origination,0,segmentation only,1.0,0.08590496515871376,no,,,0,,seller names change with mergers; use for concentration and segments only,approved with treatment
+special_eligibility_program,loans,origination,origination,0,"PD application, PD behavioural, LGD, EAD",1.0,0.06347603885703887,no,,,0,,corrected after delivery for 637 loans (full population): check the as-of value before final model use,approved with treatment
+zip3,loans,origination,origination,0,segmentation only,0.9999999652762875,0.027593259059743202,no,,,0,,too many small areas; use the pooled groups of step 1.11a for segments,approved with treatment
+federal_funds_rate_pct,economy_monthly,economy,economy,,not usable,,,,,,0,,revised series: not known at the time; use the known-at column,not usable
+house_price_change_12m_pct,economy_monthly,economy,economy,,not usable,,,,,,0,,revised series: not known at the time; use the known-at column,not usable
+house_price_change_1m_pct,economy_monthly,economy,economy,,not usable,,,,,,0,,revised series: not known at the time; use the known-at column,not usable
+month,economy_monthly,economy,key,,not usable,,,,,,0,,,not usable
+national_house_price_index_nsa,economy_monthly,economy,economy,,not usable,,,,,,0,,revised series: not known at the time; use the known-at column,not usable
+national_house_price_index_sa,economy_monthly,economy,economy,,not usable,,,,,,0,,revised series: not known at the time; use the known-at column,not usable
+period,economy_monthly,economy,key,,not usable,,,,,,0,,,not usable
+quarter_label,economy_monthly,economy,key,,not usable,,,,,,0,,,not usable
+reporting_period,economy_monthly,economy,key,,not usable,,,,,,0,,,not usable
+unemployment_change_12m,economy_monthly,economy,economy,,not usable,,,,,,0,,revised series: not known at the time; use the known-at column,not usable
+unemployment_change_1m,economy_monthly,economy,economy,,not usable,,,,,,0,,revised series: not known at the time; use the known-at column,not usable
+unemployment_missing,economy_monthly,economy,economy,,not usable,,,,,,0,,revised series: not known at the time; use the known-at column,not usable
+unemployment_rate_pct,economy_monthly,economy,economy,,not usable,,,,,,0,,revised series: not known at the time; use the known-at column,not usable
+year,economy_monthly,economy,key,,not usable,,,,,,0,,,not usable
+acquisition_quarter,loan_months,key,key,,not usable,1.0,,,,,0,,,not usable
+alt_delinquency_resolution_count,loan_months,forbearance and modification,monthly,1,not usable,0.005830385003235334,,,,,0,,use the value from the month before; almost always blank (0.6% filled): nothing to learn from,not usable
+asset_recovery_costs,loan_months,loss and disposition,quarantined,,not usable,0.00015766682145279754,,,,,0,,loss amount: used only to measure realised loss,not usable
+credit_enhancement_proceeds,loan_months,loss and disposition,quarantined,,not usable,0.00014479995806911672,,,,,0,,loss amount: used only to measure realised loss,not usable
+disposition_date,loan_months,loss and disposition,quarantined,,not usable,0.00020238782313574958,,,,,0,,outcome or exit field: never an input,not usable
+exit_reason,loan_months,loss and disposition,quarantined,,not usable,0.012722482495493286,,,,,0,,outcome or exit field: never an input,not usable
+foreclosure_costs,loan_months,loss and disposition,quarantined,,not usable,0.0001989160901426665,,,,,0,,loss amount: used only to measure realised loss,not usable
+foreclosure_date,loan_months,loss and disposition,quarantined,,not usable,0.0002042523673173133,,,,,0,,outcome or exit field: never an input,not usable
+foreclosure_writeoff,loan_months,loss and disposition,quarantined,,not usable,0.009565072731324828,,,,,0,,outcome or exit field: never an input,not usable
+holding_taxes,loan_months,loss and disposition,quarantined,,not usable,0.00018760452210784666,,,,,0,,loss amount: used only to measure realised loss,not usable
+last_paid_date,loan_months,loss and disposition,quarantined,,not usable,0.0002042421093072529,,,,,0,,outcome or exit field: never an input,not usable
+loan_id,loan_months,key,key,,not usable,1.0,,,,,0,,,not usable
+misc_holding_expenses,loan_months,loss and disposition,quarantined,,not usable,0.00019148235161684963,,,,,0,,loss amount: used only to measure realised loss,not usable
+months_to_amortization,loan_months,monthly performance,monthly,1,not usable,0.0,,,,,0,,use the value from the month before; almost always blank (0.0% filled): nothing to learn from,not usable
+net_sales_proceeds,loan_months,loss and disposition,quarantined,,not usable,0.0001986873968595556,,,,,0,,loss amount: used only to measure realised loss,not usable
+other_foreclosure_proceeds,loan_months,loss and disposition,quarantined,,not usable,0.00016015891448511408,,,,,0,,loss amount: used only to measure realised loss,not usable
+preservation_repair_costs,loan_months,loss and disposition,quarantined,,not usable,0.00018178732528507485,,,,,0,,loss amount: used only to measure realised loss,not usable
+principal_forgiveness,loan_months,forbearance and modification,quarantined,,not usable,0.009562335652875774,,,,,0,,outcome or exit field: never an input,not usable
+reporting_period,loan_months,key,key,,not usable,1.0,,,,,0,,,not usable
+repurchase_make_whole_flag,loan_months,loss and disposition,quarantined,,not usable,0.012722500899570157,,,,,0,,outcome or exit field: never an input,not usable
+repurchase_make_whole_proceeds,loan_months,loss and disposition,quarantined,,not usable,0.00012691481582266094,,,,,0,,loss amount: used only to measure realised loss,not usable
+servicer_activity,loan_months,administrative,quarantined,,not usable,0.9872775175045068,,,,,0,,outcome or exit field: never an input,not usable
+total_deferral_amount,loan_months,forbearance and modification,monthly,1,not usable,0.005641464137071798,,,,,0,,use the value from the month before; almost always blank (0.6% filled): nothing to learn from,not usable
+upb_at_removal,loan_months,loss and disposition,quarantined,,not usable,0.012722011230442865,,,,,0,,outcome or exit field: never an input,not usable
+zero_balance_code,loan_months,loss and disposition,quarantined,,not usable,0.012722482495493286,,,,,0,,outcome or exit field: never an input,not usable
+zero_balance_date,loan_months,loss and disposition,quarantined,,not usable,0.012722482495493286,,,,,0,,outcome or exit field: never an input,not usable
+acquisition_quarter,loans,key,key,,not usable,1.0,,,,,0,,,not usable
+amortization_type,loans,origination,origination,0,not usable,1.0,2.341984270685497e-06,no,,,0,,too weak to help (IV 0.000 < 0.02),not usable
+co_borrower_credit_score,loans,origination,origination,0,not usable,0.4867414622377544,0.4722941650829938,yes,,50.95117086341301,0,2.0884937979338685,"repeats credit_score (r = 0.73), which is stronger",not usable
+high_balance_loan,loans,origination,origination,0,not usable,1.0,0.0030238212535868953,no,,,0,,too weak to help (IV 0.003 < 0.02),not usable
+hltv_refi_option,loans,origination,origination,0,not usable,1.0,1.8921010774650247e-07,no,,,0,,too weak to help (IV 0.000 < 0.02),not usable
+interest_only,loans,origination,origination,0,not usable,0.7815167171757788,0.008896571395186514,no,,,0,0.794446745529949,too weak to help (IV 0.009 < 0.02),not usable
+io_first_pi_date,loans,origination,origination,0,not usable,1.7361856224107395e-08,2.341984270685497e-06,no,,,0,,almost always blank (0.0% filled): nothing to learn from,not usable
+loan_id,loans,key,key,,not usable,1.0,,,,,0,,,not usable
+mi_pct,loans,origination,origination,0,not usable,0.20785353843658014,0.17795413548729838,no,,5.927600517872413,0,0.402701172149349,"repeats orig_ltv (r = 0.76), which is stronger",not usable
+num_units,loans,origination,origination,0,not usable,1.0,0.00158734918792849,yes,,1.013343723945091,0,,too weak to help (IV 0.002 < 0.02),not usable
+occupancy,loans,origination,origination,0,not usable,1.0,0.006695272572490879,no,0.01888571470720474,,0,,too weak to help (IV 0.007 < 0.02),not usable
+orig_classic_fico,loans,origination,origination,0,not usable,0.2695794687577564,0.24458541349938592,yes,,269.5034983223752,0,0.7834929084602266,"repeats credit_score (r = 0.94), which is stronger",not usable
+orig_cltv,loans,origination,origination,0,not usable,0.994674788820798,0.2619795104059186,no,,39.182906299542395,6323,1.2221602670670144,"repeats orig_ltv (r = 0.98), which is stronger",not usable
+orig_upb,loans,origination,origination,0,not usable,1.0,0.016769497828836463,no,1.144127081857032,1.3745896330213616,0,,too weak to help (IV 0.017 < 0.02),not usable
+prepay_penalty,loans,origination,origination,0,not usable,0.9999627414565431,0.0013550106499767448,no,,,0,,too weak to help (IV 0.001 < 0.02),not usable
+property_type,loans,origination,origination,0,not usable,1.0,0.005341988918293346,no,,,0,,too weak to help (IV 0.005 < 0.02),not usable
+relocation_mortgage,loans,origination,origination,0,not usable,1.0,0.0025446735764773037,no,,,0,,too weak to help (IV 0.003 < 0.02),not usable
+house_price_index_sa,state_house_prices_monthly,economy,economy,,not usable,,,,,,0,,revised series: not known at the time; use the known-at column,not usable
+interpolated,state_house_prices_monthly,economy,economy,,not usable,,,,,,0,,revised series: not known at the time; use the known-at column,not usable
+known_quarter_label,state_house_prices_monthly,economy,key,,not usable,,,,,,0,,,not usable
+month,state_house_prices_monthly,economy,key,,not usable,,,,,,0,,,not usable
+period,state_house_prices_monthly,economy,key,,not usable,,,,,,0,,,not usable
+quarter_label,state_house_prices_monthly,economy,key,,not usable,,,,,,0,,,not usable
+state,state_house_prices_monthly,economy,key,,not usable,,,,,,0,,,not usable
+year,state_house_prices_monthly,economy,key,,not usable,,,,,,0,,,not usable

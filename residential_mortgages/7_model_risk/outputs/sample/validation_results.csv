@@ -1,0 +1,42 @@
+model_id,test,metric,value,threshold,light,source,source_table
+M2-APP,out-of-time Gini,gini,0.5291766204809683,"green >= 0.5, red < 0.35",green,"pd_validation_results[application_score_gini, out_of_time].value",pd_validation_results
+M2-BEH,out-of-time Gini,gini,0.7340530957236231,"green >= 0.5, red < 0.35",green,"pd_validation_results[behavioural_score_gini, out_of_time].value",pd_validation_results
+M2-BEH,"score PSI, train vs latest snapshot",psi,0.03974134022069914,"green <= 0.1, red >= 0.25",green,"pd_validation_results[behavioural_score_psi, train_vs_latest_snapshot].value",pd_validation_results
+M2-PIT,out-of-time Gini,gini,0.7294428275897133,"green >= 0.5, red < 0.35",green,"pd_validation_results[pit_pd_gini, out_of_time].value",pd_validation_results
+M2-TTC,lowest out-of-time capital PD binomial p by grade,binomial_p,0.0687201065744862,"green >= 0.05, red < 0.01",green,pd_validation_results[oot_capital_pd_grade_*].value (minimum),pd_validation_results
+M2-TTC,"grade PSI, train vs latest snapshot",psi,0.555195340222618,"green <= 0.1, red >= 0.25",red,"pd_validation_results[grade_distribution_psi, train_vs_latest_snapshot].value",pd_validation_results
+M3-LGD,"LGD back-test, test split (mature)",relative_error,0.09575286696199381,"green <= 0.1, red >= 0.25",green,"lgd_predictions[test, mature] predicted vs realised",lgd_predictions
+M3-LGD,"LGD back-test, out of time (mature)",relative_error,2.9800501003542488,"green <= 0.1, red >= 0.25",red,"lgd_predictions[out_of_time, mature] predicted vs realised",lgd_predictions
+M6-SAT,out-of-time RMSE / development mean default rate,rmse_share,0.30002720954555867,"green <= 0.25, red >= 0.5",amber,satellite_fit (test RMSE / development mean),satellite_fit
+M5-AIRB,"A-IRB / standardised RWA, latest December",info,0.9119426506001578,n/a (benchmark),n/a,output_floor.irb_to_standardised (latest),output_floor
+M5-FIRB,"F-IRB / A-IRB RWA, latest December",info,0.9878943553657558,n/a (benchmark),n/a,rwa_comparison (latest December),rwa_comparison
+M5-EC,"economic capital / A-IRB capital, latest December, implied correlation",info,0.3712219167643965,n/a (benchmark),n/a,"economic_capital.ec_to_airb_capital (latest, base)",economic_capital
+M6-PROJ,challenger (Vasicek) / ARDL peak severe default rate,info,0.7434705333278925,n/a (benchmark),n/a,stress_projection (severe),stress_projection
+M2-APP,implementation checks passed (latest run),test_pass_rate,1.0,"green >= 1.0, red < 1.0",green,"run_log (sample, steps 2.1)",run_log
+M2-BEH,implementation checks passed (latest run),test_pass_rate,1.0,"green >= 1.0, red < 1.0",green,"run_log (sample, steps 2.2)",run_log
+M2-PIT,implementation checks passed (latest run),test_pass_rate,1.0,"green >= 1.0, red < 1.0",green,"run_log (sample, steps 2.3)",run_log
+M2-TTC,implementation checks passed (latest run),test_pass_rate,1.0,"green >= 1.0, red < 1.0",green,"run_log (sample, steps 2.4, 2.5, 2.6, 2.7)",run_log
+M3-LGD,implementation checks passed (latest run),test_pass_rate,1.0,"green >= 1.0, red < 1.0",green,"run_log (sample, steps 3.1)",run_log
+M3-EAD,implementation checks passed (latest run),test_pass_rate,1.0,"green >= 1.0, red < 1.0",green,"run_log (sample, steps 3.2)",run_log
+M3-DLGD,implementation checks passed (latest run),test_pass_rate,1.0,"green >= 1.0, red < 1.0",green,"run_log (sample, steps 3.3)",run_log
+M3-EL,implementation checks passed (latest run),test_pass_rate,1.0,"green >= 1.0, red < 1.0",green,"run_log (sample, steps 3.4)",run_log
+M4-STAGE,implementation checks passed (latest run),test_pass_rate,1.0,"green >= 1.0, red < 1.0",green,"run_log (sample, steps 4.1)",run_log
+M4-LTPD,implementation checks passed (latest run),test_pass_rate,1.0,"green >= 1.0, red < 1.0",green,"run_log (sample, steps 4.2)",run_log
+M4-FWD,implementation checks passed (latest run),test_pass_rate,1.0,"green >= 1.0, red < 1.0",green,"run_log (sample, steps 4.3)",run_log
+M4-ECL,implementation checks passed (latest run),test_pass_rate,1.0,"green >= 1.0, red < 1.0",green,"run_log (sample, steps 4.4)",run_log
+M5-SA,implementation checks passed (latest run),test_pass_rate,1.0,"green >= 1.0, red < 1.0",green,"run_log (sample, steps 5.1)",run_log
+M5-FIRB,implementation checks passed (latest run),test_pass_rate,1.0,"green >= 1.0, red < 1.0",green,"run_log (sample, steps 5.2)",run_log
+M5-AIRB,implementation checks passed (latest run),test_pass_rate,1.0,"green >= 1.0, red < 1.0",green,"run_log (sample, steps 5.3)",run_log
+M5-FLOOR,implementation checks passed (latest run),test_pass_rate,1.0,"green >= 1.0, red < 1.0",green,"run_log (sample, steps 5.4)",run_log
+M5-EC,implementation checks passed (latest run),test_pass_rate,1.0,"green >= 1.0, red < 1.0",green,"run_log (sample, steps 5.5)",run_log
+M6-SAT,implementation checks passed (latest run),test_pass_rate,1.0,"green >= 1.0, red < 1.0",green,"run_log (sample, steps 6.1)",run_log
+M6-PROJ,implementation checks passed (latest run),test_pass_rate,1.0,"green >= 1.0, red < 1.0",green,"run_log (sample, steps 6.2)",run_log
+M6-REV,implementation checks passed (latest run),test_pass_rate,1.0,"green >= 1.0, red < 1.0",green,"run_log (sample, steps 6.3)",run_log
+M3-EAD,outcome back-test stored in a table,none,,an outcome metric must exist,grey,no table,
+M3-DLGD,outcome back-test stored in a table,none,,an outcome metric must exist,grey,no table,
+M4-STAGE,outcome back-test stored in a table,none,,an outcome metric must exist,grey,no table,
+M4-LTPD,outcome back-test stored in a table,none,,an outcome metric must exist,grey,no table,
+M4-FWD,outcome back-test stored in a table,none,,an outcome metric must exist,grey,no table,
+M5-EC,outcome back-test stored in a table,none,,an outcome metric must exist,grey,no table,
+M6-PROJ,outcome back-test stored in a table,none,,an outcome metric must exist,grey,no table,
+M6-REV,outcome back-test stored in a table,none,,an outcome metric must exist,grey,no table,

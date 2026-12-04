@@ -1,0 +1,8 @@
+category,data_limit,loans,rows,balance,note
+A,unknown arrears months,9139,9139,0.0,"loan-months; mostly exit months, where Fannie Mae blanks arrears (balance 0)"
+A,masked early balances (estimated),12019,72074,13755832831.57,loan-months; balance estimated from the repayment schedule (step 1.13)
+A,blank DTI,234,14187,37569000.0,rows = loan-months of these loans; balance = original balance; kept as its own band
+A,blank credit score,58,3470,9116000.0,rows = loan-months of these loans; balance = original balance; kept as its own band
+A,restated origination fields (largest: seller_name),5637956,11364154,,"full-population counts; rows = loan-field restatements; no balance: only counts per quarter are kept, not which loans; loans holds the corrected value"
+A,assistance plan and deferral fields start late,12920,661963,103538891496.62,loan-months before 2020 where the fields did not exist yet
+A,estimated unpaid interest on credit exits,231,231,35523756.87000001,rows = credit exits; balance = balance at default; estimate (balance x rate / 12 x months since last paid) totals 3349175

@@ -1,0 +1,171 @@
+area,rate,economy_value,economy_lead_months,quarters,correlation
+national,default_rate,unemployment_pct,0,104,0.6730764320495538
+national,default_rate,unemployment_change_12m,0,104,0.24476642490628092
+national,default_rate,national_hpi_change_12m,0,104,-0.5752028154127127
+national,default_rate,fed_funds_pct,0,104,-0.453535490005781
+national,cure_rate,unemployment_pct,0,97,-0.1883190706906491
+national,cure_rate,unemployment_change_12m,0,97,0.017193474718357134
+national,cure_rate,national_hpi_change_12m,0,97,0.14433291075550062
+national,cure_rate,fed_funds_pct,0,97,0.16573576031275292
+national,smm_full,unemployment_pct,0,104,0.43491535178538926
+national,smm_full,unemployment_change_12m,0,104,0.2376161291353094
+national,smm_full,national_hpi_change_12m,0,104,0.12093625047164172
+national,smm_full,fed_funds_pct,0,104,-0.48602055988808224
+national,loss_rate,unemployment_pct,0,104,0.6126887566056267
+national,loss_rate,unemployment_change_12m,0,104,0.012864161604781538
+national,loss_rate,national_hpi_change_12m,0,104,-0.45748819552255704
+national,loss_rate,fed_funds_pct,0,104,-0.454740829477426
+national,default_rate,unemployment_pct,3,103,0.6735956979367055
+national,default_rate,unemployment_change_12m,3,103,0.3064578999705782
+national,default_rate,national_hpi_change_12m,3,103,-0.6257934488276642
+national,default_rate,fed_funds_pct,3,103,-0.4096169580285671
+national,cure_rate,unemployment_pct,3,97,-0.12965515969457186
+national,cure_rate,unemployment_change_12m,3,97,0.05515230305113573
+national,cure_rate,national_hpi_change_12m,3,97,0.1289807217893454
+national,cure_rate,fed_funds_pct,3,97,0.16312239687788493
+national,smm_full,unemployment_pct,3,103,0.4093613158815818
+national,smm_full,unemployment_change_12m,3,103,0.24698082451902206
+national,smm_full,national_hpi_change_12m,3,103,0.022104050026265424
+national,smm_full,fed_funds_pct,3,103,-0.41902764002636417
+national,loss_rate,unemployment_pct,3,103,0.6235978102854587
+national,loss_rate,unemployment_change_12m,3,103,0.043884667939680544
+national,loss_rate,national_hpi_change_12m,3,103,-0.5014618360617037
+national,loss_rate,fed_funds_pct,3,103,-0.4560593253449855
+national,default_rate,unemployment_pct,6,102,0.5779087758698026
+national,default_rate,unemployment_change_12m,6,102,0.31759117585079244
+national,default_rate,national_hpi_change_12m,6,102,-0.6758600790320718
+national,default_rate,fed_funds_pct,6,102,-0.3757322256063859
+national,cure_rate,unemployment_pct,6,97,-0.07817997529947429
+national,cure_rate,unemployment_change_12m,6,97,0.10210401663958694
+national,cure_rate,national_hpi_change_12m,6,97,0.12788764349506562
+national,cure_rate,fed_funds_pct,6,97,0.1520805436428942
+national,smm_full,unemployment_pct,6,102,0.34842411735168655
+national,smm_full,unemployment_change_12m,6,102,0.2636870399747612
+national,smm_full,national_hpi_change_12m,6,102,-0.07280228181475139
+national,smm_full,fed_funds_pct,6,102,-0.3307779716161626
+national,loss_rate,unemployment_pct,6,102,0.6195943504280393
+national,loss_rate,unemployment_change_12m,6,102,0.0909907168183095
+national,loss_rate,national_hpi_change_12m,6,102,-0.5646413928523724
+national,loss_rate,fed_funds_pct,6,102,-0.44254796469695784
+national,default_rate,unemployment_pct,9,101,0.5039993771452213
+national,default_rate,unemployment_change_12m,9,101,0.29696602514403303
+national,default_rate,national_hpi_change_12m,9,101,-0.699305412859686
+national,default_rate,fed_funds_pct,9,101,-0.2982347337789265
+national,cure_rate,unemployment_pct,9,97,-0.12843450607217854
+national,cure_rate,unemployment_change_12m,9,97,0.06831557774177703
+national,cure_rate,national_hpi_change_12m,9,97,0.16536136242711894
+national,cure_rate,fed_funds_pct,9,97,0.1418005052266155
+national,smm_full,unemployment_pct,9,101,0.30728247206910303
+national,smm_full,unemployment_change_12m,9,101,0.2949041377691477
+national,smm_full,national_hpi_change_12m,9,101,-0.150565849671358
+national,smm_full,fed_funds_pct,9,101,-0.23870160968871315
+national,loss_rate,unemployment_pct,9,101,0.6101530988943548
+national,loss_rate,unemployment_change_12m,9,101,0.12196551785763547
+national,loss_rate,national_hpi_change_12m,9,101,-0.6196136770678787
+national,loss_rate,fed_funds_pct,9,101,-0.4241297553929557
+national,default_rate,unemployment_pct,12,100,0.4380502993814096
+national,default_rate,unemployment_change_12m,12,100,0.3109543588245636
+national,default_rate,national_hpi_change_12m,12,100,-0.7087029627223977
+national,default_rate,fed_funds_pct,12,100,-0.2125279778260144
+national,cure_rate,unemployment_pct,12,97,-0.20383190314631727
+national,cure_rate,unemployment_change_12m,12,97,-0.07526122974451174
+national,cure_rate,national_hpi_change_12m,12,97,0.1835921469013102
+national,cure_rate,fed_funds_pct,12,97,0.1158523833159533
+national,smm_full,unemployment_pct,12,100,0.19245150538285494
+national,smm_full,unemployment_change_12m,12,100,0.23901522994483057
+national,smm_full,national_hpi_change_12m,12,100,-0.19928553603678953
+national,smm_full,fed_funds_pct,12,100,-0.13873242998098656
+national,loss_rate,unemployment_pct,12,100,0.5936768448629131
+national,loss_rate,unemployment_change_12m,12,100,0.1361968505595422
+national,loss_rate,national_hpi_change_12m,12,100,-0.6548095135449823
+national,loss_rate,fed_funds_pct,12,100,-0.3973499301565959
+national,default_rate,unemployment_pct,18,98,0.2709035397623467
+national,default_rate,unemployment_change_12m,18,98,0.21783393613638916
+national,default_rate,national_hpi_change_12m,18,98,-0.6450510959284363
+national,default_rate,fed_funds_pct,18,98,0.01669428744007877
+national,cure_rate,unemployment_pct,18,97,-0.17075675736614268
+national,cure_rate,unemployment_change_12m,18,97,-0.04154182304078549
+national,cure_rate,national_hpi_change_12m,18,97,0.2127586674865026
+national,cure_rate,fed_funds_pct,18,97,0.010455544356502302
+national,smm_full,unemployment_pct,18,98,0.10969751659551936
+national,smm_full,unemployment_change_12m,18,98,0.1767683861047612
+national,smm_full,national_hpi_change_12m,18,98,-0.25891986787453414
+national,smm_full,fed_funds_pct,18,98,0.024271350906010892
+national,loss_rate,unemployment_pct,18,98,0.5298472369634444
+national,loss_rate,unemployment_change_12m,18,98,0.1158257163895354
+national,loss_rate,national_hpi_change_12m,18,98,-0.6983622546693486
+national,loss_rate,fed_funds_pct,18,98,-0.30826379779618485
+national,default_rate,unemployment_pct,24,96,0.12954897431490078
+national,default_rate,unemployment_change_12m,24,96,0.1355134617616545
+national,default_rate,national_hpi_change_12m,24,96,-0.5508388978178275
+national,default_rate,fed_funds_pct,24,96,0.23020056502010972
+national,cure_rate,unemployment_pct,24,96,-0.14614397861981102
+national,cure_rate,unemployment_change_12m,24,96,-0.07077271701032897
+national,cure_rate,national_hpi_change_12m,24,96,0.23210019598060522
+national,cure_rate,fed_funds_pct,24,96,-0.005490695243119896
+national,smm_full,unemployment_pct,24,96,0.0029196993371790377
+national,smm_full,unemployment_change_12m,24,96,0.06777090685826102
+national,smm_full,national_hpi_change_12m,24,96,-0.25494061294551484
+national,smm_full,fed_funds_pct,24,96,0.21530952507036302
+national,loss_rate,unemployment_pct,24,96,0.46245648009970525
+national,loss_rate,unemployment_change_12m,24,96,0.16452603361569032
+national,loss_rate,national_hpi_change_12m,24,96,-0.6965590302626639
+national,loss_rate,fed_funds_pct,24,96,-0.18309846259115733
+state AZ,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.47824041166431247
+state CA,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.4304075535139894
+state CO,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.01650097431877827
+state CT,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.5421588896636748
+state GA,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.3877747292147537
+state KY,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.4242417166525245
+state MA,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.44703136970400587
+state MD,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.2352100879833658
+state ME,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,24,-0.32987721904011286
+state NH,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.5511790742052931
+state NV,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.41299819522303605
+state RI,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,24,-0.09185065496045579
+state SD,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,24,
+state UT,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,0.07485433627254676
+state WA,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,0.1469823050205283
+state DC,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,23,
+state HI,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,24,-0.28514133032044314
+state IN,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.37463364013604866
+state LA,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.15066596839252933
+state MO,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.26242516589877757
+state NE,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,
+state NM,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,0.0702931710666908
+state OH,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.5781756259352828
+state OR,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.2984143826998377
+state VA,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.39952419215717133
+state WI,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.2952510181969764
+state AL,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.3652210414789223
+state DE,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,0.11581998791860107
+state IA,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,0.041652344025252995
+state IL,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.4966302682574469
+state MI,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.2812927891006421
+state MS,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,0.02978338150334451
+state MT,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.3292493335536693
+state ND,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,
+state NJ,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.08700632883407636
+state NY,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.06484262534163036
+state PA,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.470437353101652
+state SC,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.43060512438764365
+state TN,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.3200211042845058
+state WY,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,0.26128992319918437
+state AK,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,24,
+state AR,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.2546146830480752
+state FL,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.5171782386544472
+state ID,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.45112792374815286
+state KS,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,
+state MN,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.21168490925864794
+state NC,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.5841062464920043
+state OK,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,0.018970726078008184
+state TX,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.14084733387806714
+state VT,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,24,
+state WV,default_rate_12m,state_hpi_change_over_outcome_year_coincident,0,25,-0.005323706778564096
+national,smm_full,avg_rate_incentive,0,82,0.5944562804539313
+national,smm_full,avg_rate_incentive,3,82,0.4970262354211719
+national,smm_full,avg_rate_incentive,6,82,0.4008891040244535
+national,smm_full,avg_rate_incentive,9,82,0.3324134678974599
+national,smm_full,avg_rate_incentive,12,82,0.24812266234196712
+national,smm_full,avg_rate_incentive,18,81,0.14632144305801476
+national,smm_full,avg_rate_incentive,24,81,0.022529053330011966

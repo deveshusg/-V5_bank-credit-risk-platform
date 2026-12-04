@@ -1,0 +1,41 @@
+[paths]
+full_database = "data/mortgages.duckdb"
+sample_database = "data/mortgages_sample.duckdb"
+parquet_folder = "data/raw/parquet"
+macro_folder = "data/raw/macro"
+references_folder = "data/raw/references"
+raw_zip = "data/raw/Performance_All.zip"
+clean_parquet_folder = "data/clean/loan_months_clean"
+
+[data]
+first_quarter = "2000Q1"
+last_quarter = "2025Q4"
+data_cut_month = "2025-12"
+
+[duckdb]
+memory_limit = "6GB"  # 8GB let step 1.14 grow past the 11 GB run cap (DuckDB window and join buffers go over its own limit)
+threads = 6
+temp_directory = "data/tmp"
+
+[eras]
+early_2000s = [2000, 2003]
+boom = [2004, 2006]
+crisis = [2007, 2009]
+recovery = [2010, 2019]
+pandemic = [2020, 2021]
+rate_rises = [2022, 2025]
+reference_era = "recovery"
+
+[default_definition]
+arrears_trigger_months = 3
+cure_clean_months_arrears = 3
+cure_clean_months_restructured = 12
+credit_exit_codes = ["02", "03", "09", "15"]
+covid_relief_start = "2020-03"
+covid_relief_end = "2022-12"
+
+[windows]
+outcome_months = 12
+snapshot_month_of_year = 12
+monthly_snapshots_last_months = 24
+out_of_time_from = "2021-12"
